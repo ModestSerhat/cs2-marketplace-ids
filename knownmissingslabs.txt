@@ -1726,7 +1726,6 @@ Sticker Slab | MOUZ (Gold, Ranked) | Cologne 2026
 Sticker Slab | paiN Gaming (Gold, Ranked) | Cologne 2026
 Sticker Slab | Monte (Gold, Ranked) | Cologne 2026
 Sticker Slab | Sharks Esports (Gold, Ranked) | Cologne 2026
-Sticker Slab | Gaimin Gladiators (Gold, Ranked) | Cologne 2026
 Sticker Slab | THUNDERdOWNUNDER (Gold, Ranked) | Cologne 2026
 Sticker Slab | snow (Gold, Ranked) | Cologne 2026
 Sticker Slab | Swisher (Gold, Ranked) | Cologne 2026
@@ -1742,7 +1741,6 @@ Sticker Slab | Astralis (Holo) | Singapore 2026
 Sticker Slab | M80 (Holo) | Singapore 2026
 Sticker Slab | Wildcard (Holo) | Singapore 2026
 Sticker Slab | FlyQuest (Holo) | Singapore 2026
-Sticker Slab | Lynn Vision (Holo) | Singapore 2026
 Sticker Slab | PR (Holo) | Singapore 2026
 Sticker Slab | PR (Gold) | Singapore 2026
 Sticker Slab | torzsi (Holo) | Singapore 2026
@@ -10144,6 +10142,7 @@ Sticker Slab | Sharks Esports (Foil, Ranked) | Cologne 2026
 Sticker Slab | Sharks Esports (Holo, Ranked) | Cologne 2026
 Sticker Slab | Gaimin Gladiators (Foil, Ranked) | Cologne 2026
 Sticker Slab | Gaimin Gladiators (Holo, Ranked) | Cologne 2026
+Sticker Slab | Gaimin Gladiators (Gold, Ranked) | Cologne 2026
 Sticker Slab | Team Liquid (Foil, Ranked) | Cologne 2026
 Sticker Slab | Team Liquid (Holo, Ranked) | Cologne 2026
 Sticker Slab | Team Liquid (Gold, Ranked) | Cologne 2026
@@ -10696,6 +10695,7 @@ Sticker Slab | Chinggis Warriors | Singapore 2026
 Sticker Slab | Chinggis Warriors (Foil) | Singapore 2026
 Sticker Slab | Lynn Vision | Singapore 2026
 Sticker Slab | Lynn Vision (Foil) | Singapore 2026
+Sticker Slab | Lynn Vision (Holo) | Singapore 2026
 Sticker Slab | Lynn Vision (Gold) | Singapore 2026
 Sticker Slab | PR | Singapore 2026
 Sticker Slab | PR (Foil) | Singapore 2026
