@@ -354,7 +354,6 @@ Sticker Slab | CeRq | Katowice 2019
 Sticker Slab | DavCost | Katowice 2019
 Sticker Slab | Lekr0 | Katowice 2019
 Sticker Slab | AZR | Katowice 2019
-Sticker Slab | flamie (Gold) | Katowice 2019
 Sticker Slab | jkaem | Katowice 2019
 Sticker Slab | felps (Gold) | Katowice 2019
 Sticker Slab | tabseN (Gold) | Katowice 2019
@@ -521,7 +520,6 @@ Sticker Slab | Astra Militarum 1
 Sticker Slab | bodyy (Foil) | Austin 2025
 Sticker Slab | Ariucle (Holo) | Austin 2025
 Sticker Slab | Attacker | Austin 2025
-Sticker Slab | Buzz (Holo) | Austin 2025
 Sticker Slab | FUT (Gold) | Cologne 2026
 Sticker Slab | paiN Gaming (Gold) | Cologne 2026
 Sticker Slab | B8 (Gold) | Cologne 2026
@@ -567,14 +565,12 @@ Sticker Slab | maxxkor (Gold, Ranked) | Cologne 2026
 Sticker Slab | rdnzao (Gold, Ranked) | Cologne 2026
 Sticker Slab | MOUZ (Holo) | Singapore 2026
 Sticker Slab | MOUZ (Gold) | Singapore 2026
-Sticker Slab | Vitality (Gold) | Singapore 2026
 Sticker Slab | Aurora (Holo) | Singapore 2026
 Sticker Slab | Aurora (Gold) | Singapore 2026
 Sticker Slab | BB Team (Holo) | Singapore 2026
 Sticker Slab | BB Team (Gold) | Singapore 2026
 Sticker Slab | Legacy (Holo) | Singapore 2026
 Sticker Slab | Legacy (Gold) | Singapore 2026
-Sticker Slab | FUT (Holo) | Singapore 2026
 Sticker Slab | FUT (Gold) | Singapore 2026
 Sticker Slab | Nemiga (Holo) | Singapore 2026
 Sticker Slab | Nemiga (Gold) | Singapore 2026
@@ -586,7 +582,6 @@ Sticker Slab | The Mongolz (Holo) | Singapore 2026
 Sticker Slab | The Mongolz (Gold) | Singapore 2026
 Sticker Slab | MIBR (Holo) | Singapore 2026
 Sticker Slab | MIBR (Gold) | Singapore 2026
-Sticker Slab | Ninjas in Pyjamas (Holo) | Singapore 2026
 Sticker Slab | Ninjas in Pyjamas (Gold) | Singapore 2026
 Sticker Slab | PVISION (Holo) | Singapore 2026
 Sticker Slab | PVISION (Gold) | Singapore 2026
@@ -604,7 +599,6 @@ Sticker Slab | DENDELE (Gold) | Singapore 2026
 Sticker Slab | Imperial Esports (Holo) | Singapore 2026
 Sticker Slab | Imperial Esports (Gold) | Singapore 2026
 Sticker Slab | Wildcard (Gold) | Singapore 2026
-Sticker Slab | GOSH (Gold) | Singapore 2026
 Sticker Slab | FlyQuest (Gold) | Singapore 2026
 Sticker Slab | Chinggis Warriors (Holo) | Singapore 2026
 Sticker Slab | Chinggis Warriors (Gold) | Singapore 2026
@@ -665,7 +659,6 @@ Sticker Slab | TRY (Holo) | Singapore 2026
 Sticker Slab | TRY (Gold) | Singapore 2026
 Sticker Slab | cmtry (Holo) | Singapore 2026
 Sticker Slab | cmtry (Gold) | Singapore 2026
-Sticker Slab | dem0n (Holo) | Singapore 2026
 Sticker Slab | dem0n (Gold) | Singapore 2026
 Sticker Slab | dziugss (Holo) | Singapore 2026
 Sticker Slab | dziugss (Gold) | Singapore 2026
@@ -703,7 +696,6 @@ Sticker Slab | fame (Gold) | Singapore 2026
 Sticker Slab | nafany (Holo) | Singapore 2026
 Sticker Slab | nafany (Gold) | Singapore 2026
 Sticker Slab | Aleksib (Holo) | Singapore 2026
-Sticker Slab | Aleksib (Gold) | Singapore 2026
 Sticker Slab | b1t (Gold) | Singapore 2026
 Sticker Slab | iM (Holo) | Singapore 2026
 Sticker Slab | iM (Gold) | Singapore 2026
@@ -770,13 +762,11 @@ Sticker Slab | nilo (Gold) | Singapore 2026
 Sticker Slab | susp (Holo) | Singapore 2026
 Sticker Slab | susp (Gold) | Singapore 2026
 Sticker Slab | frozen (Gold) | Singapore 2026
-Sticker Slab | JBOEN (Holo) | Singapore 2026
 Sticker Slab | JBOEN (Gold) | Singapore 2026
 Sticker Slab | jcobbb (Holo) | Singapore 2026
 Sticker Slab | jcobbb (Gold) | Singapore 2026
 Sticker Slab | Neityu (Holo) | Singapore 2026
 Sticker Slab | Neityu (Gold) | Singapore 2026
-Sticker Slab | Twistzz (Gold) | Singapore 2026
 Sticker Slab | Jorko (Holo) | Singapore 2026
 Sticker Slab | JT (Holo) | Singapore 2026
 Sticker Slab | JT (Gold) | Singapore 2026
@@ -879,7 +869,6 @@ Sticker Slab | tikuak (Holo) | Singapore 2026
 Sticker Slab | tikuak (Gold) | Singapore 2026
 Sticker Slab | C4LLM3SU3 (Gold) | Singapore 2026
 Sticker Slab | EmiliaQAQ (Gold) | Singapore 2026
-Sticker Slab | Starry (Gold) | Singapore 2026
 Sticker Slab | westmelon (Holo) | Singapore 2026
 Sticker Slab | westmelon (Gold) | Singapore 2026
 Sticker Slab | z4KR (Holo) | Singapore 2026
@@ -915,6 +904,7 @@ Sticker Slab | kauez (Holo) | Shanghai 2024
 Sticker Slab | Monte (Gold) | Cologne 2026
 Sticker Slab | The One (Gold) | Singapore 2026
 Sticker Slab | Natus Vincere (Holo) | Singapore 2026
+Sticker Slab | dem0n (Holo) | Singapore 2026
 Sticker Slab | frozen (Holo) | Singapore 2026
 Sticker Slab | Jorko (Gold) | Singapore 2026
 Sticker Slab | rain (Holo) | Singapore 2026
@@ -946,7 +936,6 @@ Sticker Slab | Dosia (Foil) | Boston 2018
 Sticker Slab | Dosia (Foil) | MLG Columbus 2016
 Sticker Slab | Dosia (Gold) | Boston 2018
 Sticker Slab | Dosia | Cologne 2016
-Sticker Slab | Dosia | MLG Columbus 2016
 Sticker Slab | Edward (Foil) | Cluj-Napoca 2015
 Sticker Slab | Edward | Atlanta 2017
 Sticker Slab | Edward | Cologne 2015
@@ -1016,7 +1005,6 @@ Sticker Slab | NEO | Atlanta 2017
 Sticker Slab | NEO | Cologne 2016
 Sticker Slab | NEO | MLG Columbus 2016
 Sticker Slab | Natus Vincere (Foil) | Atlanta 2017
-Sticker Slab | Natus Vincere | Katowice 2014
 Sticker Slab | Ninjas in Pyjamas (Foil) | DreamHack 2014
 Sticker Slab | Ninjas in Pyjamas (Holo) | Katowice 2014
 Sticker Slab | Ninjas in Pyjamas | Katowice 2014
@@ -1100,7 +1088,6 @@ Sticker Slab | aizy | MLG Columbus 2016
 Sticker Slab | allu (Foil) | Cluj-Napoca 2015
 Sticker Slab | allu | Cluj-Napoca 2015
 Sticker Slab | apEX (Foil) | Atlanta 2017
-Sticker Slab | apEX (Foil) | MLG Columbus 2016
 Sticker Slab | autimatic (Foil) | Boston 2018
 Sticker Slab | autimatic (Gold) | Krakow 2017
 Sticker Slab | bodyy (Foil) | Boston 2018
@@ -1551,7 +1538,6 @@ Sticker Slab | FL1T | Copenhagen 2024
 Sticker Slab | jL | Copenhagen 2024
 Sticker Slab | b1t | Copenhagen 2024
 Sticker Slab | Queenix | Copenhagen 2024
-Sticker Slab | latto | Copenhagen 2024
 Sticker Slab | Hobbit | Copenhagen 2024
 Sticker Slab | kyxsan | Copenhagen 2024
 Sticker Slab | Queenix (Glitter) | Copenhagen 2024
@@ -1595,7 +1581,6 @@ Sticker Slab | JDC (Holo) | Shanghai 2024
 Sticker Slab | bLitz (Glitter) | Shanghai 2024
 Sticker Slab | INS (Gold) | Shanghai 2024
 Sticker Slab | mzinho (Holo) | Shanghai 2024
-Sticker Slab | n0rb3r7 (Holo) | Shanghai 2024
 Sticker Slab | bodyy (Holo) | Shanghai 2024
 Sticker Slab | blameF (Gold) | Shanghai 2024
 Sticker Slab | afro (Gold) | Shanghai 2024
@@ -1624,6 +1609,7 @@ Sticker Slab | nicx (Gold) | Austin 2025
 Sticker Slab | efire (Gold) | Austin 2025
 Sticker Slab | Genestealer Cults 1
 Sticker Slab | INS (Foil) | Austin 2025
+Sticker Slab | Buzz (Holo) | Austin 2025
 Sticker Slab | zorte (Gold) | Austin 2025
 Sticker Slab | controlez (Holo) | Austin 2025
 Sticker Slab | efire (Holo) | Austin 2025
@@ -1677,7 +1663,6 @@ Sticker Slab | FalleN (Gold) | Cologne 2026
 Sticker Slab | Jimpphat (Gold) | Cologne 2026
 Sticker Slab | Brollan | Cologne 2026
 Sticker Slab | torzsi (Gold) | Cologne 2026
-Sticker Slab | Krabeni (Gold) | Cologne 2026
 Sticker Slab | cmtry (Gold) | Cologne 2026
 Sticker Slab | dziugss (Gold) | Cologne 2026
 Sticker Slab | NertZ (Gold) | Cologne 2026
@@ -1733,27 +1718,28 @@ Sticker Slab | br0 (Gold, Ranked) | Cologne 2026
 Sticker Slab | koala (Gold, Ranked) | Cologne 2026
 Sticker Slab | doc (Gold, Ranked) | Cologne 2026
 Sticker Slab | Vitality (Holo) | Singapore 2026
+Sticker Slab | Vitality (Gold) | Singapore 2026
 Sticker Slab | FURIA (Gold) | Singapore 2026
-Sticker Slab | Team Spirit (Gold) | Singapore 2026
 Sticker Slab | Falcons (Gold) | Singapore 2026
 Sticker Slab | PGL (Holo) | Singapore 2026
+Sticker Slab | FUT (Holo) | Singapore 2026
 Sticker Slab | Astralis (Holo) | Singapore 2026
+Sticker Slab | Ninjas in Pyjamas (Holo) | Singapore 2026
 Sticker Slab | M80 (Holo) | Singapore 2026
 Sticker Slab | Wildcard (Holo) | Singapore 2026
+Sticker Slab | GOSH (Gold) | Singapore 2026
 Sticker Slab | FlyQuest (Holo) | Singapore 2026
 Sticker Slab | PR (Holo) | Singapore 2026
 Sticker Slab | PR (Gold) | Singapore 2026
 Sticker Slab | torzsi (Holo) | Singapore 2026
 Sticker Slab | ropz (Gold) | Singapore 2026
-Sticker Slab | FalleN (Holo) | Singapore 2026
 Sticker Slab | KSCERATO (Holo) | Singapore 2026
 Sticker Slab | zont1x (Holo) | Singapore 2026
-Sticker Slab | karrigan (Holo) | Singapore 2026
 Sticker Slab | karrigan (Gold) | Singapore 2026
-Sticker Slab | kyousuke (Holo) | Singapore 2026
 Sticker Slab | kyousuke (Gold) | Singapore 2026
 Sticker Slab | TeSeS (Holo) | Singapore 2026
 Sticker Slab | TeSeS (Gold) | Singapore 2026
+Sticker Slab | Aleksib (Gold) | Singapore 2026
 Sticker Slab | b1t (Holo) | Singapore 2026
 Sticker Slab | Jame (Gold) | Singapore 2026
 Sticker Slab | EliGE (Holo) | Singapore 2026
@@ -1761,9 +1747,9 @@ Sticker Slab | EliGE (Gold) | Singapore 2026
 Sticker Slab | NAF (Holo) | Singapore 2026
 Sticker Slab | device (Gold) | Singapore 2026
 Sticker Slab | jks (Holo) | Singapore 2026
-Sticker Slab | C4LLM3SU3 (Holo) | Singapore 2026
 Sticker Slab | EmiliaQAQ (Holo) | Singapore 2026
 Sticker Slab | Starry (Holo) | Singapore 2026
+Sticker Slab | Starry (Gold) | Singapore 2026
 
 IDs of sticker slabs known to be missing on buff.market and cs.money:
 Sticker Slab | kyxsan (Foil) | Cologne 2026
@@ -1923,6 +1909,7 @@ Sticker Slab | Dosia (Foil) | Krakow 2017
 Sticker Slab | Dosia (Gold) | Krakow 2017
 Sticker Slab | Dosia | Boston 2018
 Sticker Slab | Dosia | Krakow 2017
+Sticker Slab | Dosia | MLG Columbus 2016
 Sticker Slab | Dragon
 Sticker Slab | Dragon (Foil)
 Sticker Slab | DreamHack (Foil) | Cluj-Napoca 2015
@@ -2345,6 +2332,7 @@ Sticker Slab | Natus Vincere | Cologne 2014
 Sticker Slab | Natus Vincere | Cologne 2015
 Sticker Slab | Natus Vincere | Cologne 2016
 Sticker Slab | Natus Vincere | DreamHack 2014
+Sticker Slab | Natus Vincere | Katowice 2014
 Sticker Slab | Natus Vincere | Katowice 2015
 Sticker Slab | Natus Vincere | Krakow 2017
 Sticker Slab | Natus Vincere | MLG Columbus 2016
@@ -2761,6 +2749,7 @@ Sticker Slab | apEX (Foil) | Boston 2018
 Sticker Slab | apEX (Foil) | Cluj-Napoca 2015
 Sticker Slab | apEX (Foil) | Cologne 2015
 Sticker Slab | apEX (Foil) | Krakow 2017
+Sticker Slab | apEX (Foil) | MLG Columbus 2016
 Sticker Slab | apEX (Gold) | Boston 2018
 Sticker Slab | apEX (Gold) | Krakow 2017
 Sticker Slab | apEX | Atlanta 2017
@@ -3722,6 +3711,7 @@ Sticker Slab | malta | Katowice 2019
 Sticker Slab | Dima | Katowice 2019
 Sticker Slab | Vega Squadron | Katowice 2019
 Sticker Slab | NiKo (Foil) | Katowice 2019
+Sticker Slab | flamie (Gold) | Katowice 2019
 Sticker Slab | Kvik | Katowice 2019
 Sticker Slab | Rickeh (Foil) | Katowice 2019
 Sticker Slab | RUSH (Foil) | Katowice 2019
@@ -6700,6 +6690,7 @@ Sticker Slab | Jimpphat (Glitter) | Copenhagen 2024
 Sticker Slab | ZywOo | Copenhagen 2024
 Sticker Slab | adamS | Copenhagen 2024
 Sticker Slab | Nodios (Gold) | Copenhagen 2024
+Sticker Slab | latto | Copenhagen 2024
 Sticker Slab | stadodo | Copenhagen 2024
 Sticker Slab | nexa | Copenhagen 2024
 Sticker Slab | zont1x | Copenhagen 2024
@@ -7548,6 +7539,7 @@ Sticker Slab | Rare Atom (Gold) | Shanghai 2024
 Sticker Slab | dexter (Gold) | Shanghai 2024
 Sticker Slab | s-chilla (Glitter) | Shanghai 2024
 Sticker Slab | YEKINDAR (Glitter) | Shanghai 2024
+Sticker Slab | n0rb3r7 (Holo) | Shanghai 2024
 Sticker Slab | FURIA (Glitter) | Shanghai 2024
 Sticker Slab | Jimpphat (Gold) | Shanghai 2024
 Sticker Slab | NAF (Holo) | Shanghai 2024
@@ -9546,6 +9538,7 @@ Sticker Slab | lauNX (Gold) | Cologne 2026
 Sticker Slab | Krabeni | Cologne 2026
 Sticker Slab | Krabeni (Foil) | Cologne 2026
 Sticker Slab | Krabeni (Holo) | Cologne 2026
+Sticker Slab | Krabeni (Gold) | Cologne 2026
 Sticker Slab | cmtry | Cologne 2026
 Sticker Slab | cmtry (Foil) | Cologne 2026
 Sticker Slab | cmtry (Holo) | Cologne 2026
@@ -10631,6 +10624,7 @@ Sticker Slab | Aurora (Foil) | Singapore 2026
 Sticker Slab | Team Spirit | Singapore 2026
 Sticker Slab | Team Spirit (Foil) | Singapore 2026
 Sticker Slab | Team Spirit (Holo) | Singapore 2026
+Sticker Slab | Team Spirit (Gold) | Singapore 2026
 Sticker Slab | BB Team | Singapore 2026
 Sticker Slab | BB Team (Foil) | Singapore 2026
 Sticker Slab | Falcons | Singapore 2026
@@ -10722,6 +10716,7 @@ Sticker Slab | ZywOo (Holo) | Singapore 2026
 Sticker Slab | ZywOo (Gold) | Singapore 2026
 Sticker Slab | FalleN | Singapore 2026
 Sticker Slab | FalleN (Foil) | Singapore 2026
+Sticker Slab | FalleN (Holo) | Singapore 2026
 Sticker Slab | FalleN (Gold) | Singapore 2026
 Sticker Slab | KSCERATO | Singapore 2026
 Sticker Slab | KSCERATO (Foil) | Singapore 2026
@@ -10767,8 +10762,10 @@ Sticker Slab | zorte | Singapore 2026
 Sticker Slab | zorte (Foil) | Singapore 2026
 Sticker Slab | karrigan | Singapore 2026
 Sticker Slab | karrigan (Foil) | Singapore 2026
+Sticker Slab | karrigan (Holo) | Singapore 2026
 Sticker Slab | kyousuke | Singapore 2026
 Sticker Slab | kyousuke (Foil) | Singapore 2026
+Sticker Slab | kyousuke (Holo) | Singapore 2026
 Sticker Slab | m0NESY | Singapore 2026
 Sticker Slab | m0NESY (Foil) | Singapore 2026
 Sticker Slab | m0NESY (Holo) | Singapore 2026
@@ -10905,6 +10902,7 @@ Sticker Slab | frozen | Singapore 2026
 Sticker Slab | frozen (Foil) | Singapore 2026
 Sticker Slab | JBOEN | Singapore 2026
 Sticker Slab | JBOEN (Foil) | Singapore 2026
+Sticker Slab | JBOEN (Holo) | Singapore 2026
 Sticker Slab | jcobbb | Singapore 2026
 Sticker Slab | jcobbb (Foil) | Singapore 2026
 Sticker Slab | Neityu | Singapore 2026
@@ -10912,6 +10910,7 @@ Sticker Slab | Neityu (Foil) | Singapore 2026
 Sticker Slab | Twistzz | Singapore 2026
 Sticker Slab | Twistzz (Foil) | Singapore 2026
 Sticker Slab | Twistzz (Holo) | Singapore 2026
+Sticker Slab | Twistzz (Gold) | Singapore 2026
 Sticker Slab | EliGE | Singapore 2026
 Sticker Slab | EliGE (Foil) | Singapore 2026
 Sticker Slab | Jorko | Singapore 2026
@@ -11027,6 +11026,7 @@ Sticker Slab | tikuak | Singapore 2026
 Sticker Slab | tikuak (Foil) | Singapore 2026
 Sticker Slab | C4LLM3SU3 | Singapore 2026
 Sticker Slab | C4LLM3SU3 (Foil) | Singapore 2026
+Sticker Slab | C4LLM3SU3 (Holo) | Singapore 2026
 Sticker Slab | EmiliaQAQ | Singapore 2026
 Sticker Slab | EmiliaQAQ (Foil) | Singapore 2026
 Sticker Slab | Starry | Singapore 2026
