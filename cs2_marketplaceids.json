@@ -162675,7 +162675,7 @@
       "csmoney_phase_nameids": {
         "Phase 1": 2599756,
         "Phase 2": 2599704,
-        "Phase 3": null,
+        "Phase 3": 2599888,
         "Phase 4": 2599843,
         "Ruby": 2599747,
         "Sapphire": 2599773,
@@ -166949,6 +166949,7 @@
       "buff163_goods_id": 1117170,
       "youpin_id": 111892,
       "buffmarket_goods_id": 34353,
+      "csmoney_nameid": 2600803,
       "buff163_sticker_id": 130093,
       "buffmarket_sticker_id": 11337
     },
@@ -233274,6 +233275,7 @@
     },
     "Sticker Slab | nitr0 (Foil) | Boston 2018": {
       "buff163_goods_id": 1133759,
+      "youpin_id": 128110,
       "buffmarket_goods_id": 43139,
       "buff163_charm_id": 140646
     },
@@ -240864,6 +240866,7 @@
       "buff163_goods_id": 1135673,
       "youpin_id": 122568,
       "buffmarket_goods_id": 46887,
+      "csmoney_nameid": 2622141,
       "buff163_sticker_id": 142365,
       "buffmarket_sticker_id": 13132
     },
@@ -242404,6 +242407,7 @@
       "buff163_goods_id": 1135953,
       "youpin_id": 122801,
       "buffmarket_goods_id": 47014,
+      "csmoney_nameid": 2622137,
       "buff163_sticker_id": 142511,
       "buffmarket_sticker_id": 13234
     },
@@ -247937,6 +247941,7 @@
     },
     "Sticker Slab | kisserek (Holo) | Cologne 2026": {
       "buff163_goods_id": 1137088,
+      "youpin_id": 128054,
       "buffmarket_goods_id": 47787,
       "buff163_charm_id": 143418
     },
@@ -249426,6 +249431,7 @@
     },
     "Souvenir AUG | Navy Murano (Minimal Wear)": {
       "buff163_goods_id": 1137427,
+      "youpin_id": 128141,
       "buffmarket_goods_id": 48097
     },
     "Souvenir MP7 | Groundwater (Battle-Scarred)": {
@@ -249563,6 +249569,7 @@
     },
     "Souvenir XM1014 | XoooM (Minimal Wear)": {
       "buff163_goods_id": 1137463,
+      "youpin_id": 128090,
       "buffmarket_goods_id": 48123
     },
     "Souvenir Five-SeveN | Violent Daimyo (Factory New)": {
@@ -249899,6 +249906,7 @@
     },
     "Souvenir Dual Berettas | BorDeux (Battle-Scarred)": {
       "buff163_goods_id": 1137546,
+      "youpin_id": 128127,
       "buffmarket_goods_id": 48193
     },
     "Souvenir Desert Eagle | Mint Fan (Factory New)": {
@@ -249908,6 +249916,7 @@
     },
     "Souvenir MAC-10 | Storm Camo (Battle-Scarred)": {
       "buff163_goods_id": 1137548,
+      "youpin_id": 128084,
       "buffmarket_goods_id": 48195
     },
     "Sticker Slab | LNZ (Holo) | Cologne 2026": {
@@ -250174,6 +250183,7 @@
     },
     "Souvenir USP-S | Pathfinder (Factory New)": {
       "buff163_goods_id": 1137606,
+      "youpin_id": 128131,
       "buffmarket_goods_id": 48248
     },
     "Souvenir Dual Berettas | Silver Pour (Minimal Wear)": {
@@ -250230,6 +250240,7 @@
     },
     "Souvenir M4A4 | Jungle Tiger (Minimal Wear)": {
       "buff163_goods_id": 1137626,
+      "youpin_id": 128030,
       "buffmarket_goods_id": 48258
     },
     "Souvenir MAC-10 | Surfwood (Factory New)": {
@@ -250345,6 +250356,7 @@
     },
     "Souvenir USP-S | Cortex (Factory New)": {
       "buff163_goods_id": 1137661,
+      "youpin_id": 128026,
       "buffmarket_goods_id": 48281
     },
     "Souvenir AK-47 | Slate (Well-Worn)": {
@@ -250359,6 +250371,7 @@
     },
     "Souvenir USP-S | Jawbreaker (Minimal Wear)": {
       "buff163_goods_id": 1137664,
+      "youpin_id": 128070,
       "buffmarket_goods_id": 48284
     },
     "Sticker Slab | yxngstxr (Gold) | Cologne 2026": {
@@ -250402,6 +250415,7 @@
     },
     "Souvenir P250 | Forest Night (Minimal Wear)": {
       "buff163_goods_id": 1137672,
+      "youpin_id": 128032,
       "buffmarket_goods_id": 48292
     },
     "Souvenir MAC-10 | Storm Camo (Factory New)": {
@@ -250526,6 +250540,7 @@
     },
     "Souvenir Five-SeveN | Jungle (Field-Tested)": {
       "buff163_goods_id": 1137703,
+      "youpin_id": 128154,
       "buffmarket_goods_id": 48316
     },
     "Souvenir MP9 | Dry Season (Field-Tested)": {
@@ -250635,6 +250650,7 @@
     },
     "Souvenir Glock-18 | Ironwork (Field-Tested)": {
       "buff163_goods_id": 1137725,
+      "youpin_id": 128164,
       "buffmarket_goods_id": 48338
     },
     "Souvenir Five-SeveN | Candy Apple (Factory New)": {
@@ -250971,6 +250987,7 @@
     },
     "Souvenir Glock-18 | Off World (Minimal Wear)": {
       "buff163_goods_id": 1137805,
+      "youpin_id": 128064,
       "buffmarket_goods_id": 48407
     },
     "Souvenir AK-47 | Fire Serpent (Field-Tested)": {
@@ -250985,6 +251002,7 @@
     },
     "Souvenir MAC-10 | Snow Splash (Field-Tested)": {
       "buff163_goods_id": 1137808,
+      "youpin_id": 128067,
       "buffmarket_goods_id": 48409
     },
     "Souvenir P250 | Inferno (Factory New)": {
@@ -251667,6 +251685,7 @@
     },
     "Souvenir M4A4 | Zubastick (Field-Tested)": {
       "buff163_goods_id": 1137964,
+      "youpin_id": 128057,
       "buffmarket_goods_id": 48549
     },
     "Sticker Slab | RpK (Gold) | Boston 2018": {
@@ -251932,6 +251951,7 @@
     },
     "Souvenir MP7 | Astrolabe (Minimal Wear)": {
       "buff163_goods_id": 1138024,
+      "youpin_id": 128144,
       "buffmarket_goods_id": 48604
     },
     "Souvenir CZ75-Auto | Pink Pearl (Factory New)": {
@@ -252387,6 +252407,7 @@
     },
     "Souvenir M4A4 | Zubastick (Battle-Scarred)": {
       "buff163_goods_id": 1138126,
+      "youpin_id": 128017,
       "buffmarket_goods_id": 48703
     },
     "Souvenir AWP | Ice Coaled (Battle-Scarred)": {
@@ -252567,6 +252588,7 @@
     },
     "Souvenir SG 553 | Safari Print (Field-Tested)": {
       "buff163_goods_id": 1138165,
+      "youpin_id": 128121,
       "buffmarket_goods_id": 48739
     },
     "Souvenir AK-47 | Point Disarray (Minimal Wear)": {
@@ -252639,6 +252661,7 @@
     },
     "Souvenir AK-47 | Case Hardened (Well-Worn)": {
       "buff163_goods_id": 1138181,
+      "youpin_id": 128160,
       "buffmarket_goods_id": 48755
     },
     "Souvenir MAC-10 | Surfwood (Minimal Wear)": {
@@ -252664,10 +252687,12 @@
     },
     "Souvenir AK-47 | Uncharted (Minimal Wear)": {
       "buff163_goods_id": 1138187,
+      "youpin_id": 128023,
       "buffmarket_goods_id": 48760
     },
     "Souvenir AWP | Chromatic Aberration (Minimal Wear)": {
       "buff163_goods_id": 1138188,
+      "youpin_id": 128082,
       "buffmarket_goods_id": 48761
     },
     "Souvenir AK-47 | Leet Museo (Battle-Scarred)": {
@@ -253168,6 +253193,7 @@
     },
     "Souvenir M4A1-S | Basilisk (Field-Tested)": {
       "buff163_goods_id": 1138296,
+      "youpin_id": 128055,
       "buffmarket_goods_id": 48864
     },
     "Souvenir AUG | Commando Company (Minimal Wear)": {
@@ -253224,6 +253250,7 @@
     },
     "Souvenir USP-S | PC-GRN (Battle-Scarred)": {
       "buff163_goods_id": 1138309,
+      "youpin_id": 128105,
       "buffmarket_goods_id": 48876
     },
     "Souvenir Zeus x27 | Tosai (Field-Tested)": {
@@ -253246,6 +253273,7 @@
     },
     "Souvenir Five-SeveN | Hybrid (Factory New)": {
       "buff163_goods_id": 1138314,
+      "youpin_id": 128027,
       "buffmarket_goods_id": 48881
     },
     "Souvenir AK-47 | Frontside Misty (Minimal Wear)": {
@@ -253274,6 +253302,7 @@
     },
     "Souvenir AWP | Ice Coaled (Field-Tested)": {
       "buff163_goods_id": 1138320,
+      "youpin_id": 128119,
       "buffmarket_goods_id": 48887
     },
     "Souvenir Dual Berettas | Polished Malachite (Battle-Scarred)": {
@@ -253283,6 +253312,7 @@
     },
     "Souvenir MP7 | Cirrus (Minimal Wear)": {
       "buff163_goods_id": 1138322,
+      "youpin_id": 128080,
       "buffmarket_goods_id": 48889
     },
     "Souvenir SSG 08 | Green Ceramic (Minimal Wear)": {
@@ -253296,6 +253326,7 @@
     },
     "Souvenir Dual Berettas | Elite 1.6 (Factory New)": {
       "buff163_goods_id": 1138325,
+      "youpin_id": 128063,
       "buffmarket_goods_id": 48892
     },
     "Sticker Slab | kensizor (Gold) | Cologne 2026": {
@@ -253543,6 +253574,7 @@
     },
     "Souvenir Galil AR | Connexion (Factory New)": {
       "buff163_goods_id": 1138380,
+      "youpin_id": 128117,
       "buffmarket_goods_id": 48943
     },
     "Souvenir Five-SeveN | Heat Treated (Field-Tested)": {
@@ -253562,6 +253594,7 @@
     },
     "Souvenir Negev | Raw Ceramic (Field-Tested)": {
       "buff163_goods_id": 1138384,
+      "youpin_id": 128140,
       "buffmarket_goods_id": 48947
     },
     "Souvenir Desert Eagle | The Bronze (Field-Tested)": {
@@ -253615,6 +253648,7 @@
     },
     "Souvenir Nova | Turquoise Pour (Factory New)": {
       "buff163_goods_id": 1138396,
+      "youpin_id": 128028,
       "buffmarket_goods_id": 48958
     },
     "Souvenir Glock-18 | Moonrise (Minimal Wear)": {
@@ -253657,10 +253691,12 @@
     },
     "Souvenir Five-SeveN | Dark Polymer (Field-Tested)": {
       "buff163_goods_id": 1138405,
+      "youpin_id": 128129,
       "buffmarket_goods_id": 48967
     },
     "Souvenir MP9 | Goo (Minimal Wear)": {
       "buff163_goods_id": 1138406,
+      "youpin_id": 128076,
       "buffmarket_goods_id": 48968
     },
     "Souvenir Tec-9 | Citric Acid (Minimal Wear)": {
@@ -253678,6 +253714,7 @@
     },
     "Souvenir M249 | Sleet (Field-Tested)": {
       "buff163_goods_id": 1138410,
+      "youpin_id": 128132,
       "buffmarket_goods_id": 48972
     },
     "Souvenir MAG-7 | MAGnitude (Factory New)": {
@@ -254029,6 +254066,7 @@
     },
     "Souvenir M4A1-S | Leaded Glass (Minimal Wear)": {
       "buff163_goods_id": 1138810,
+      "youpin_id": 128100,
       "buffmarket_goods_id": 49046
     },
     "Sticker Slab | olofmeister | London 2018": {
@@ -254089,6 +254127,7 @@
     },
     "Souvenir FAMAS | ZX Spectron (Field-Tested)": {
       "buff163_goods_id": 1138875,
+      "youpin_id": 128039,
       "buffmarket_goods_id": 49058
     },
     "Souvenir AWP | Electric Hive (Minimal Wear)": {
@@ -254226,6 +254265,7 @@
     },
     "Souvenir AWP | Mortis (Field-Tested)": {
       "buff163_goods_id": 1138957,
+      "youpin_id": 128101,
       "buffmarket_goods_id": 49088
     },
     "Sticker Slab | CeRq (Gold) | Rio 2022": {
@@ -254334,6 +254374,7 @@
     },
     "Souvenir Desert Eagle | Conspiracy (Minimal Wear)": {
       "buff163_goods_id": 1138992,
+      "youpin_id": 128050,
       "buffmarket_goods_id": 49110
     },
     "Sticker Slab | piriajr (Gold) | Cologne 2026": {
@@ -255199,6 +255240,7 @@
     },
     "Souvenir Five-SeveN | Sky Blue (Battle-Scarred)": {
       "buff163_goods_id": 1146172,
+      "youpin_id": 128086,
       "buffmarket_goods_id": 49273
     },
     "Souvenir Dual Berettas | Urban Shock (Factory New)": {
@@ -255208,6 +255250,7 @@
     },
     "Souvenir AK-47 | Blue Laminate (Factory New)": {
       "buff163_goods_id": 1146174,
+      "youpin_id": 128056,
       "buffmarket_goods_id": 49275
     },
     "Souvenir Glock-18 | Vogue (Factory New)": {
@@ -255263,10 +255306,12 @@
     },
     "Souvenir Galil AR | Tornado (Factory New)": {
       "buff163_goods_id": 1146191,
+      "youpin_id": 128122,
       "buffmarket_goods_id": 49287
     },
     "Souvenir MAC-10 | Last Dive (Factory New)": {
       "buff163_goods_id": 1146195,
+      "youpin_id": 128058,
       "buffmarket_goods_id": 49288
     },
     "Souvenir SG 553 | Heavy Metal (Minimal Wear)": {
@@ -255357,6 +255402,7 @@
     },
     "Souvenir Glock-18 | Bunsen Burner (Minimal Wear)": {
       "buff163_goods_id": 1146227,
+      "youpin_id": 128053,
       "buffmarket_goods_id": 49307
     },
     "Sticker Slab | Staehr (Gold) | Cologne 2026": {
@@ -256130,6 +256176,7 @@
     },
     "Souvenir Desert Eagle | Mulberry (Battle-Scarred)": {
       "buff163_goods_id": 1146500,
+      "youpin_id": 128118,
       "buffmarket_goods_id": 49436
     },
     "Souvenir M4A1-S | Night Terror (Battle-Scarred)": {
@@ -256155,6 +256202,7 @@
     },
     "Souvenir Dual Berettas | Dualing Dragons (Field-Tested)": {
       "buff163_goods_id": 1146510,
+      "youpin_id": 128161,
       "buffmarket_goods_id": 49442
     },
     "Souvenir Five-SeveN | Boost Protocol (Field-Tested)": {
@@ -256213,6 +256261,7 @@
     },
     "Souvenir AK-47 | Inheritance (Battle-Scarred)": {
       "buff163_goods_id": 1146529,
+      "youpin_id": 128068,
       "buffmarket_goods_id": 49455
     },
     "Sticker Slab | boltz | Cologne 2015": {
@@ -256236,6 +256285,7 @@
     },
     "Souvenir USP-S | Torque (Field-Tested)": {
       "buff163_goods_id": 1146534,
+      "youpin_id": 128151,
       "buffmarket_goods_id": 49460
     },
     "Souvenir Desert Eagle | Oxide Blaze (Battle-Scarred)": {
@@ -258208,6 +258258,7 @@
     },
     "Souvenir SG 553 | Night Camo (Field-Tested)": {
       "buff163_goods_id": 1147117,
+      "youpin_id": 128134,
       "buffmarket_goods_id": 49802
     },
     "Souvenir Nova | Yorkshire (Factory New)": {
@@ -258238,6 +258289,7 @@
     },
     "Souvenir Tec-9 | Sultan (Field-Tested)": {
       "buff163_goods_id": 1147135,
+      "youpin_id": 128078,
       "buffmarket_goods_id": 49808
     },
     "Sticker Slab | NITRO! (Lenticular)": {
@@ -258287,6 +258339,7 @@
     },
     "Souvenir Desert Eagle | Mint Fan (Field-Tested)": {
       "buff163_goods_id": 1147164,
+      "youpin_id": 128150,
       "buffmarket_goods_id": 49818
     },
     "Sticker Slab | story (Gold) | Cologne 2026": {
@@ -258310,6 +258363,7 @@
     },
     "Souvenir XM1014 | Black Tie (Factory New)": {
       "buff163_goods_id": 1147173,
+      "youpin_id": 128047,
       "buffmarket_goods_id": 49823
     },
     "Sticker Slab | DeStiNy | Berlin 2019": {
@@ -258390,6 +258444,7 @@
     },
     "Souvenir Nova | Currents (Field-Tested)": {
       "buff163_goods_id": 1147199,
+      "youpin_id": 128116,
       "buffmarket_goods_id": 49840
     },
     "Sticker Slab | Spiidi | Cologne 2016": {
@@ -258475,6 +258530,7 @@
     },
     "Sticker Slab | device (Gold) | Boston 2018": {
       "buff163_goods_id": 1147230,
+      "youpin_id": 128148,
       "buffmarket_goods_id": 49857,
       "buff163_charm_id": 144292
     },
@@ -258564,6 +258620,7 @@
     },
     "Souvenir P90 | Desert Halftone (Minimal Wear)": {
       "buff163_goods_id": 1147266,
+      "youpin_id": 128036,
       "buffmarket_goods_id": 49874
     },
     "Souvenir USP-S | Cyrex (Field-Tested)": {
@@ -258902,6 +258959,7 @@
     },
     "Souvenir AUG | Lapis Lazuli (Minimal Wear)": {
       "buff163_goods_id": 1147429,
+      "youpin_id": 128162,
       "buffmarket_goods_id": 49946
     },
     "Souvenir MAG-7 | Carbon Fiber (Factory New)": {
@@ -258978,6 +259036,7 @@
     },
     "Souvenir M4A1-S | Emphorosaur-S (Minimal Wear)": {
       "buff163_goods_id": 1147508,
+      "youpin_id": 128020,
       "buffmarket_goods_id": 49962
     },
     "Souvenir MP5-SD | Savannah Halftone (Battle-Scarred)": {
@@ -265990,6 +266049,7 @@
     },
     "Souvenir AK-47 | The Outsiders (Battle-Scarred)": {
       "buff163_goods_id": 1149388,
+      "youpin_id": 128112,
       "buffmarket_goods_id": 51037
     },
     "Sticker | SINNERS (Gold, Ranked) | Cologne 2026": {
@@ -266340,6 +266400,7 @@
     },
     "Souvenir Nova | Turquoise Pour (Field-Tested)": {
       "buff163_goods_id": 1150299,
+      "youpin_id": 128124,
       "buffmarket_goods_id": 51102
     },
     "Souvenir Nova | Turquoise Pour (Battle-Scarred)": {
@@ -266353,6 +266414,7 @@
     },
     "Souvenir AWP | BOOM (Minimal Wear)": {
       "buff163_goods_id": 1150309,
+      "youpin_id": 128052,
       "buffmarket_goods_id": 51105
     },
     "Souvenir M4A4 | Choppa (Well-Worn)": {
@@ -266909,10 +266971,12 @@
     },
     "Souvenir Glock-18 | Mirror Mosaic (Battle-Scarred)": {
       "buff163_goods_id": 1151248,
+      "youpin_id": 128111,
       "buffmarket_goods_id": 51221
     },
     "Souvenir M4A1-S | Decimator (Field-Tested)": {
       "buff163_goods_id": 1151249,
+      "youpin_id": 128115,
       "buffmarket_goods_id": 51223
     },
     "Souvenir AWP | Duality (Battle-Scarred)": {
@@ -266975,6 +267039,7 @@
     },
     "Souvenir MAC-10 | Light Box (Factory New)": {
       "buff163_goods_id": 1151344,
+      "youpin_id": 128034,
       "buffmarket_goods_id": 51237
     },
     "Souvenir MAG-7 | MAGnitude (Battle-Scarred)": {
@@ -267323,6 +267388,7 @@
     },
     "Souvenir AK-47 | Blue Laminate (Field-Tested)": {
       "buff163_goods_id": 1151724,
+      "youpin_id": 128133,
       "buffmarket_goods_id": 51314
     },
     "Souvenir Glock-18 | Winterized (Minimal Wear)": {
@@ -268105,6 +268171,7 @@
     },
     "Souvenir MAC-10 | Acid Hex (Minimal Wear)": {
       "buff163_goods_id": 1152976,
+      "youpin_id": 128029,
       "buffmarket_goods_id": 51495
     },
     "Souvenir Sawed-Off | First Class (Factory New)": {
@@ -268226,6 +268293,7 @@
     },
     "Souvenir Tec-9 | Avalanche (Minimal Wear)": {
       "buff163_goods_id": 1153089,
+      "youpin_id": 128109,
       "buffmarket_goods_id": 51523
     },
     "Souvenir AUG | Signal Scanner (Factory New)": {
@@ -268314,6 +268382,7 @@
     },
     "Souvenir Desert Eagle | Corinthian (Field-Tested)": {
       "buff163_goods_id": 1153167,
+      "youpin_id": 128018,
       "buffmarket_goods_id": 51543
     },
     "Souvenir Galil AR | Phoenix Blacklight (Minimal Wear)": {
@@ -268854,6 +268923,7 @@
     },
     "Souvenir Tec-9 | Blue Blast (Well-Worn)": {
       "buff163_goods_id": 1154261,
+      "youpin_id": 128104,
       "buffmarket_goods_id": 51680
     },
     "Souvenir FAMAS | Crypsis (Field-Tested)": {
@@ -269403,6 +269473,7 @@
       "buff163_goods_id": 1154606,
       "youpin_id": 126906,
       "buffmarket_goods_id": 51770,
+      "csmoney_nameid": 2631947,
       "buff163_sticker_id": 145629,
       "buffmarket_sticker_id": 24529
     },
@@ -269605,6 +269676,7 @@
       "buff163_goods_id": 1154660,
       "youpin_id": 126979,
       "buffmarket_goods_id": 51798,
+      "csmoney_nameid": 2632077,
       "buff163_sticker_id": 145655,
       "buffmarket_sticker_id": 24553
     },
@@ -271677,6 +271749,7 @@
     },
     "Sticker | jottAAA | Singapore 2026": {
       "buff163_goods_id": 1155208,
+      "youpin_id": 128137,
       "buffmarket_goods_id": 52112,
       "buff163_sticker_id": 145908,
       "buffmarket_sticker_id": 24805
@@ -271723,6 +271796,7 @@
     },
     "Sticker | fr3nd | Singapore 2026": {
       "buff163_goods_id": 1155215,
+      "youpin_id": 128158,
       "buffmarket_goods_id": 52119,
       "buff163_sticker_id": 145915,
       "buffmarket_sticker_id": 24812
@@ -271767,6 +271841,7 @@
     },
     "Sticker | reck | Singapore 2026": {
       "buff163_goods_id": 1155222,
+      "youpin_id": 128138,
       "buffmarket_goods_id": 52126,
       "buff163_sticker_id": 145922,
       "buffmarket_sticker_id": 24819
@@ -271819,6 +271894,7 @@
     },
     "Sticker | luchov (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155230,
+      "youpin_id": 128072,
       "buffmarket_goods_id": 52134,
       "buff163_sticker_id": 145930,
       "buffmarket_sticker_id": 24827
@@ -271852,6 +271928,7 @@
     },
     "Sticker | Staehr (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155235,
+      "youpin_id": 128065,
       "buffmarket_goods_id": 52139,
       "buff163_sticker_id": 145935,
       "buffmarket_sticker_id": 24832
@@ -271994,6 +272071,7 @@
     },
     "Sticker | latto (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155256,
+      "youpin_id": 128033,
       "buffmarket_goods_id": 52160,
       "buff163_sticker_id": 145956,
       "buffmarket_sticker_id": 24853
@@ -272014,6 +272092,7 @@
     },
     "Sticker | Techno4K (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155259,
+      "youpin_id": 128089,
       "buffmarket_goods_id": 52164,
       "buff163_sticker_id": 145959,
       "buffmarket_sticker_id": 24857
@@ -272027,6 +272106,7 @@
     },
     "Sticker | malbsMd (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155262,
+      "youpin_id": 128087,
       "buffmarket_goods_id": 52165,
       "buff163_sticker_id": 145961,
       "buffmarket_sticker_id": 24858
@@ -272141,6 +272221,7 @@
     },
     "Sticker | n1ssim (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155280,
+      "youpin_id": 128143,
       "buffmarket_goods_id": 52182,
       "buff163_sticker_id": 145978,
       "buffmarket_sticker_id": 24875
@@ -272207,6 +272288,7 @@
     },
     "Sticker | MATYS (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155290,
+      "youpin_id": 128045,
       "buffmarket_goods_id": 52191,
       "buff163_sticker_id": 145988,
       "buffmarket_sticker_id": 24884
@@ -272345,6 +272427,7 @@
     },
     "Sticker | MIBR (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155312,
+      "youpin_id": 128025,
       "buffmarket_goods_id": 52214,
       "buff163_sticker_id": 146009,
       "buffmarket_sticker_id": 24907
@@ -272358,6 +272441,7 @@
     },
     "Sticker | M80 (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155314,
+      "youpin_id": 128157,
       "buffmarket_goods_id": 52213,
       "buff163_sticker_id": 146011,
       "buffmarket_sticker_id": 24906
@@ -272398,6 +272482,7 @@
     },
     "Sticker | doc (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155321,
+      "youpin_id": 128102,
       "buffmarket_goods_id": 52221,
       "buff163_sticker_id": 146017,
       "buffmarket_sticker_id": 24914
@@ -272439,6 +272524,7 @@
     },
     "Sticker | NQZ | Singapore 2026": {
       "buff163_goods_id": 1155328,
+      "youpin_id": 128113,
       "buffmarket_goods_id": 52227,
       "buff163_sticker_id": 146023,
       "buffmarket_sticker_id": 24920
@@ -272471,6 +272557,7 @@
     },
     "Sticker | sjuush (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155333,
+      "youpin_id": 128163,
       "buffmarket_goods_id": 52233,
       "buff163_sticker_id": 146028,
       "buffmarket_sticker_id": 24926
@@ -272549,6 +272636,7 @@
     },
     "Sticker | dgt (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155346,
+      "youpin_id": 128071,
       "buffmarket_goods_id": 52244,
       "buff163_sticker_id": 146040,
       "buffmarket_sticker_id": 24937
@@ -272682,6 +272770,7 @@
     },
     "Sticker | cobra (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155375,
+      "youpin_id": 128128,
       "buffmarket_goods_id": 52264,
       "buff163_sticker_id": 146060,
       "buffmarket_sticker_id": 24957
@@ -272976,6 +273065,7 @@
     },
     "Sticker | r1nkle (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155438,
+      "youpin_id": 128019,
       "buffmarket_goods_id": 52317,
       "buff163_sticker_id": 146076,
       "buffmarket_sticker_id": 24973
@@ -273362,6 +273452,7 @@
     },
     "Sticker Slab | PR (Holo) | Singapore 2026": {
       "buff163_goods_id": 1155521,
+      "youpin_id": 128136,
       "buffmarket_goods_id": 52391
     },
     "Sticker | Swisher | Singapore 2026": {
@@ -273944,7 +274035,9 @@
     "Sticker | koala | Singapore 2026": {
       "buff163_goods_id": 1155649,
       "youpin_id": 127301,
-      "buffmarket_goods_id": 52506
+      "buffmarket_goods_id": 52506,
+      "buff163_sticker_id": 146220,
+      "buffmarket_sticker_id": 25109
     },
     "Sticker Slab | kyousuke | Singapore 2026": {
       "buff163_goods_id": 1155650,
@@ -274550,6 +274643,7 @@
     },
     "Sticker | HEROIC (Foil) | Singapore 2026": {
       "buff163_goods_id": 1155785,
+      "youpin_id": 128130,
       "buffmarket_goods_id": 52627
     },
     "Sticker Slab | torzsi | Singapore 2026": {
@@ -274822,6 +274916,7 @@
     },
     "Sticker Slab | b1t (Holo) | Singapore 2026": {
       "buff163_goods_id": 1155847,
+      "youpin_id": 128044,
       "buffmarket_goods_id": 52678
     },
     "Sticker Slab | reck (Foil) | Singapore 2026": {
@@ -274881,6 +274976,7 @@
     "Sticker | mezii (Gold) | Singapore 2026": {
       "buff163_goods_id": 1155863,
       "buffmarket_goods_id": 52690,
+      "buff163_sticker_id": 146225,
       "buffmarket_sticker_id": 25104
     },
     "Sticker Slab | ZywOo (Holo) | Singapore 2026": {
@@ -275058,10 +275154,12 @@
     },
     "Sticker | dziugss (Gold) | Singapore 2026": {
       "buff163_goods_id": 1155957,
-      "buffmarket_goods_id": 52727
+      "buffmarket_goods_id": 52727,
+      "buffmarket_sticker_id": 25111
     },
     "Souvenir M4A4 | Dark Operative (Battle-Scarred)": {
       "buff163_goods_id": 1155958,
+      "youpin_id": 128120,
       "buffmarket_goods_id": 52728
     },
     "Sticker Slab | C4LLM3SU3 (Holo) | Singapore 2026": {
@@ -275080,6 +275178,7 @@
     },
     "Souvenir PP-Bizon | Traitor (Factory New)": {
       "buff163_goods_id": 1155963,
+      "youpin_id": 128095,
       "buffmarket_goods_id": 52731
     },
     "Sticker Slab | FlyQuest (Holo) | Singapore 2026": {
@@ -275095,6 +275194,7 @@
     },
     "Sticker | Hobbit (Holo) | Singapore 2026": {
       "buff163_goods_id": 1155967,
+      "youpin_id": 128031,
       "buffmarket_goods_id": 52735
     },
     "Souvenir Glock-18 | Blue Fissure (Minimal Wear)": {
@@ -275276,6 +275376,7 @@
     },
     "Souvenir Five-SeveN | Heat Treated (Battle-Scarred)": {
       "buff163_goods_id": 1156041,
+      "youpin_id": 128149,
       "buffmarket_goods_id": 52776
     },
     "Souvenir Glock-18 | Mirror Mosaic (Factory New)": {
@@ -275290,10 +275391,12 @@
       "buff163_goods_id": 1156048,
       "youpin_id": 127739,
       "buffmarket_goods_id": 52779,
-      "buff163_sticker_id": 146183
+      "buff163_sticker_id": 146183,
+      "buffmarket_sticker_id": 25110
     },
     "Souvenir XM1014 | Black Site (Factory New)": {
       "buff163_goods_id": 1156049,
+      "youpin_id": 128073,
       "buffmarket_goods_id": 52780
     },
     "Souvenir Galil AR | Chatterbox (Well-Worn)": {
@@ -275307,8 +275410,10 @@
     },
     "Sticker | yuurih (Gold) | Singapore 2026": {
       "buff163_goods_id": 1156053,
+      "youpin_id": 128093,
       "buffmarket_goods_id": 52783,
-      "buff163_sticker_id": 146217
+      "buff163_sticker_id": 146217,
+      "buffmarket_sticker_id": 25116
     },
     "Sticker Slab | nicoodoz (Holo) | Rio 2022": {
       "buff163_goods_id": 1156054,
@@ -275353,6 +275458,7 @@
       "buff163_goods_id": 1156063,
       "youpin_id": 127268,
       "buffmarket_goods_id": 52793,
+      "buff163_sticker_id": 146223,
       "buffmarket_sticker_id": 25106
     },
     "Souvenir MAC-10 | Video Cam (Minimal Wear)": {
@@ -275404,6 +275510,7 @@
     },
     "Sticker | FUT (Gold) | Singapore 2026": {
       "buff163_goods_id": 1156083,
+      "youpin_id": 128035,
       "buffmarket_goods_id": 52804,
       "buff163_sticker_id": 146158,
       "buffmarket_sticker_id": 25080
@@ -275435,7 +275542,9 @@
     },
     "Sticker | Gizmy (Gold) | Singapore 2026": {
       "buff163_goods_id": 1156095,
-      "buffmarket_goods_id": 52811
+      "buffmarket_goods_id": 52811,
+      "buff163_sticker_id": 146226,
+      "buffmarket_sticker_id": 25114
     },
     "Souvenir MP7 | Base-2 (Well-Worn)": {
       "buff163_goods_id": 1156096,
@@ -275481,6 +275590,7 @@
     },
     "Souvenir Negev | Sour Grapes (Minimal Wear)": {
       "buff163_goods_id": 1156113,
+      "youpin_id": 128142,
       "buffmarket_goods_id": 52822
     },
     "Sticker | malbsMd (Holo) | Singapore 2026": {
@@ -275604,6 +275714,7 @@
     },
     "Souvenir SSG 08 | Tiger Tear (Minimal Wear)": {
       "buff163_goods_id": 1156197,
+      "youpin_id": 128092,
       "buffmarket_goods_id": 52850
     },
     "Souvenir Galil AR | Phoenix Blacklight (Field-Tested)": {
@@ -275670,6 +275781,7 @@
     },
     "Sticker | sirah (Holo) | Singapore 2026": {
       "buff163_goods_id": 1156238,
+      "youpin_id": 128049,
       "buffmarket_goods_id": 52865
     },
     "Sticker Slab | JBOEN (Holo) | Singapore 2026": {
@@ -275691,6 +275803,7 @@
     },
     "Souvenir P250 | Lotus Imprint (Factory New)": {
       "buff163_goods_id": 1156253,
+      "youpin_id": 128159,
       "buffmarket_goods_id": 52870
     },
     "Souvenir Zeus x27 | Earth Mandala (Factory New)": {
@@ -275749,10 +275862,12 @@
     },
     "Souvenir M4A4 | Falak (Field-Tested)": {
       "buff163_goods_id": 1156280,
+      "youpin_id": 128059,
       "buffmarket_goods_id": 52886
     },
     "Sticker Slab | molodoy (Gold) | Singapore 2026": {
       "buff163_goods_id": 1156288,
+      "youpin_id": 128074,
       "buffmarket_goods_id": 52887
     },
     "Sticker | nafany (Gold) | Singapore 2026": {
@@ -275763,6 +275878,7 @@
     },
     "Souvenir Dual Berettas | Cartel (Factory New)": {
       "buff163_goods_id": 1156295,
+      "youpin_id": 128077,
       "buffmarket_goods_id": 52889
     },
     "Souvenir Galil AR | O-Ranger (Well-Worn)": {
@@ -275795,6 +275911,7 @@
     },
     "Souvenir Galil AR | Kami (Minimal Wear)": {
       "buff163_goods_id": 1156309,
+      "youpin_id": 128139,
       "buffmarket_goods_id": 52897
     },
     "Souvenir SSG 08 | Zeno (Battle-Scarred)": {
@@ -275824,6 +275941,7 @@
     },
     "Sticker | xKacpersky (Holo) | Singapore 2026": {
       "buff163_goods_id": 1156323,
+      "youpin_id": 128048,
       "buffmarket_goods_id": 52904
     },
     "Souvenir MP9 | Mount Fuji (Factory New)": {
@@ -275842,6 +275960,7 @@
     },
     "Souvenir Tec-9 | Tiger Stencil (Minimal Wear)": {
       "buff163_goods_id": 1156330,
+      "youpin_id": 128022,
       "buffmarket_goods_id": 52908
     },
     "Souvenir FAMAS | Decommissioned (Battle-Scarred)": {
@@ -275912,10 +276031,12 @@
     },
     "Souvenir FAMAS | Grey Ghost (Battle-Scarred)": {
       "buff163_goods_id": 1156354,
+      "youpin_id": 128060,
       "buffmarket_goods_id": 52925
     },
     "Souvenir SSG 08 | Mainframe 001 (Minimal Wear)": {
       "buff163_goods_id": 1156355,
+      "youpin_id": 128094,
       "buffmarket_goods_id": 52924
     },
     "Sticker | arT (Gold) | Singapore 2026": {
@@ -276026,6 +276147,7 @@
     },
     "Souvenir Galil AR | Kami (Factory New)": {
       "buff163_goods_id": 1156449,
+      "youpin_id": 128114,
       "buffmarket_goods_id": 52951
     },
     "Sticker | Astralis (Gold) | Singapore 2026": {
@@ -276037,6 +276159,7 @@
     },
     "Souvenir Five-SeveN | Desert Seal (Field-Tested)": {
       "buff163_goods_id": 1156453,
+      "youpin_id": 128024,
       "buffmarket_goods_id": 52953
     },
     "Souvenir M4A1-S | Mecha Industries (Minimal Wear)": {
@@ -276058,6 +276181,7 @@
     },
     "Souvenir SSG 08 | Dark Water (Field-Tested)": {
       "buff163_goods_id": 1156459,
+      "youpin_id": 128153,
       "buffmarket_goods_id": 52958
     },
     "Sticker Slab | poiii (Holo) | Singapore 2026": {
@@ -276091,6 +276215,7 @@
     },
     "Sticker Slab | w0nderful (Gold) | Singapore 2026": {
       "buff163_goods_id": 1156467,
+      "youpin_id": 128069,
       "buffmarket_goods_id": 52966
     },
     "Sticker Slab | Ax1Le (Gold) | Singapore 2026": {
@@ -276134,6 +276259,7 @@
     },
     "Souvenir MAC-10 | Saibā Oni (Factory New)": {
       "buff163_goods_id": 1156517,
+      "youpin_id": 128146,
       "buffmarket_goods_id": 52976
     },
     "Sticker Slab | The Mongolz (Holo) | Singapore 2026": {
@@ -276172,6 +276298,7 @@
     },
     "Souvenir MAC-10 | Pipe Down (Minimal Wear)": {
       "buff163_goods_id": 1156529,
+      "youpin_id": 128155,
       "buffmarket_goods_id": 52985
     },
     "Souvenir P90 | Mustard Gas (Minimal Wear)": {
@@ -276238,6 +276365,7 @@
     },
     "Souvenir Galil AR | Black Sand (Field-Tested)": {
       "buff163_goods_id": 1156553,
+      "youpin_id": 128061,
       "buffmarket_goods_id": 52999
     },
     "Souvenir Tec-9 | Tiger Stencil (Well-Worn)": {
@@ -276305,6 +276433,621 @@
     "Sticker | nafany (Holo) | Singapore 2026": {
       "buff163_goods_id": 1156572,
       "buffmarket_goods_id": 53019
+    },
+    "Souvenir USP-S | Black Lotus (Battle-Scarred)": {
+      "buff163_goods_id": 1156574,
+      "buffmarket_goods_id": 53020
+    },
+    "Souvenir Galil AR | Crimson Tsunami (Minimal Wear)": {
+      "buff163_goods_id": 1156575,
+      "youpin_id": 124519,
+      "buffmarket_goods_id": 53021
+    },
+    "Souvenir P90 | Sunset Lily (Factory New)": {
+      "buff163_goods_id": 1156576,
+      "youpin_id": 127949,
+      "buffmarket_goods_id": 53022
+    },
+    "Souvenir MAG-7 | Foresight (Factory New)": {
+      "buff163_goods_id": 1156577,
+      "buffmarket_goods_id": 53023
+    },
+    "Souvenir MP9 | Shredded (Factory New)": {
+      "buff163_goods_id": 1156580,
+      "youpin_id": 128041,
+      "buffmarket_goods_id": 53024
+    },
+    "Souvenir M249 | Jungle DDPAT (Minimal Wear)": {
+      "buff163_goods_id": 1156581,
+      "youpin_id": 128021,
+      "buffmarket_goods_id": 53025
+    },
+    "Souvenir Galil AR | Signal (Minimal Wear)": {
+      "buff163_goods_id": 1156582,
+      "youpin_id": 128126,
+      "buffmarket_goods_id": 53026
+    },
+    "Souvenir P2000 | Grip Tape (Field-Tested)": {
+      "buff163_goods_id": 1156583,
+      "buffmarket_goods_id": 53027
+    },
+    "Souvenir P2000 | Turf (Factory New)": {
+      "buff163_goods_id": 1156585,
+      "buffmarket_goods_id": 53028
+    },
+    "Souvenir M4A4 | Etch Lord (Well-Worn)": {
+      "buff163_goods_id": 1156588,
+      "buffmarket_goods_id": 53029
+    },
+    "Souvenir MP9 | Dune Asp (Field-Tested)": {
+      "buff163_goods_id": 1156589,
+      "buffmarket_goods_id": 53030
+    },
+    "Souvenir MP7 | Urban Hazard (Field-Tested)": {
+      "buff163_goods_id": 1156590,
+      "youpin_id": 128008,
+      "buffmarket_goods_id": 53031
+    },
+    "Souvenir M4A1-S | Golden Coil (Well-Worn)": {
+      "buff163_goods_id": 1156591,
+      "youpin_id": 127879,
+      "buffmarket_goods_id": 53033
+    },
+    "Sticker | zorte (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156592,
+      "buffmarket_goods_id": 53032
+    },
+    "Souvenir MP7 | Mischief (Minimal Wear)": {
+      "buff163_goods_id": 1156593,
+      "youpin_id": 128037,
+      "buffmarket_goods_id": 53034
+    },
+    "Souvenir Tec-9 | Ice Cap (Field-Tested)": {
+      "buff163_goods_id": 1156594,
+      "buffmarket_goods_id": 53035
+    },
+    "Sticker Slab | Snax (Gold, Ranked) | Cologne 2026": {
+      "buff163_goods_id": 1156595,
+      "youpin_id": 128040,
+      "buffmarket_goods_id": 53036
+    },
+    "Souvenir R8 Revolver | Crimson Web (Minimal Wear)": {
+      "buff163_goods_id": 1156596,
+      "buffmarket_goods_id": 53037
+    },
+    "Souvenir MP9 | Nexus (Minimal Wear)": {
+      "buff163_goods_id": 1156597,
+      "youpin_id": 128042,
+      "buffmarket_goods_id": 53038
+    },
+    "Souvenir FAMAS | Snake Song (Minimal Wear)": {
+      "buff163_goods_id": 1156598,
+      "buffmarket_goods_id": 53039
+    },
+    "Souvenir Glock-18 | Gold Toof (Minimal Wear)": {
+      "buff163_goods_id": 1156599,
+      "buffmarket_goods_id": 53040
+    },
+    "Sticker | Team Liquid (Gold) | Singapore 2026": {
+      "buff163_goods_id": 1156602,
+      "buffmarket_goods_id": 53041,
+      "buff163_sticker_id": 146105,
+      "buffmarket_sticker_id": 25024
+    },
+    "Sticker Slab | Natus Vincere (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156603,
+      "youpin_id": 127786,
+      "buffmarket_goods_id": 53042
+    },
+    "Souvenir Dual Berettas | Dualing Dragons (Minimal Wear)": {
+      "buff163_goods_id": 1156604,
+      "buffmarket_goods_id": 53043
+    },
+    "Souvenir USP-S | Monster Mashup (Minimal Wear)": {
+      "buff163_goods_id": 1156605,
+      "buffmarket_goods_id": 53044
+    },
+    "Souvenir MAG-7 | BI83 Spectrum (Factory New)": {
+      "buff163_goods_id": 1156606,
+      "buffmarket_goods_id": 53045
+    },
+    "Souvenir Desert Eagle | Naga (Minimal Wear)": {
+      "buff163_goods_id": 1156607,
+      "buffmarket_goods_id": 53046
+    },
+    "Souvenir FAMAS | Meow 36 (Factory New)": {
+      "buff163_goods_id": 1156608,
+      "buffmarket_goods_id": 53047
+    },
+    "Souvenir Galil AR | Sugar Rush (Factory New)": {
+      "buff163_goods_id": 1156609,
+      "buffmarket_goods_id": 53048
+    },
+    "Souvenir MP9 | Featherweight (Battle-Scarred)": {
+      "buff163_goods_id": 1156610,
+      "buffmarket_goods_id": 53049
+    },
+    "Souvenir P250 | Re.built (Battle-Scarred)": {
+      "buff163_goods_id": 1156611,
+      "buffmarket_goods_id": 53052
+    },
+    "Sticker | Brollan (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156612,
+      "buffmarket_goods_id": 53050
+    },
+    "Sticker | adamb (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156613,
+      "buffmarket_goods_id": 53051
+    },
+    "Souvenir Desert Eagle | Firebreathing (Battle-Scarred)": {
+      "buff163_goods_id": 1156614,
+      "buffmarket_goods_id": 53053
+    },
+    "Sticker | BELCHONOKK (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156615,
+      "buffmarket_goods_id": 53054
+    },
+    "Souvenir SSG 08 | Mainframe 001 (Factory New)": {
+      "buff163_goods_id": 1156616,
+      "buffmarket_goods_id": 53055
+    },
+    "Souvenir FAMAS | Half Sleeve (Battle-Scarred)": {
+      "buff163_goods_id": 1156617,
+      "buffmarket_goods_id": 53056
+    },
+    "Souvenir Dual Berettas | Rose Nacre (Minimal Wear)": {
+      "buff163_goods_id": 1156618,
+      "youpin_id": 125290,
+      "buffmarket_goods_id": 53057
+    },
+    "Souvenir MP9 | Cobalt Paisley (Well-Worn)": {
+      "buff163_goods_id": 1156619,
+      "buffmarket_goods_id": 53058
+    },
+    "Souvenir P90 | Neoqueen (Minimal Wear)": {
+      "buff163_goods_id": 1156620,
+      "youpin_id": 128066,
+      "buffmarket_goods_id": 53059
+    },
+    "Souvenir MP9 | Green Plaid (Field-Tested)": {
+      "buff163_goods_id": 1156621,
+      "buffmarket_goods_id": 53060
+    },
+    "Souvenir AK-47 | Neon Revolution (Minimal Wear)": {
+      "buff163_goods_id": 1156622,
+      "buffmarket_goods_id": 53061
+    },
+    "Souvenir Glock-18 | Wraiths (Minimal Wear)": {
+      "buff163_goods_id": 1156623,
+      "youpin_id": 128103,
+      "buffmarket_goods_id": 53062
+    },
+    "Souvenir SSG 08 | Fever Dream (Factory New)": {
+      "buff163_goods_id": 1156624,
+      "buffmarket_goods_id": 53063
+    },
+    "Souvenir FAMAS | Grey Ghost (Well-Worn)": {
+      "buff163_goods_id": 1156625,
+      "buffmarket_goods_id": 53064
+    },
+    "Souvenir AK-47 | Jaguar (Battle-Scarred)": {
+      "buff163_goods_id": 1156626,
+      "youpin_id": 128062,
+      "buffmarket_goods_id": 53065
+    },
+    "Souvenir P250 | Crimson Kimono (Minimal Wear)": {
+      "buff163_goods_id": 1156627,
+      "buffmarket_goods_id": 53066
+    },
+    "Sticker Slab | YEKINDAR (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156628,
+      "buffmarket_goods_id": 53067
+    },
+    "Souvenir Desert Eagle | Blue Ply (Well-Worn)": {
+      "buff163_goods_id": 1156630,
+      "youpin_id": 124759,
+      "buffmarket_goods_id": 53068
+    },
+    "Souvenir P250 | Bullfrog (Field-Tested)": {
+      "buff163_goods_id": 1156631,
+      "buffmarket_goods_id": 53069
+    },
+    "Souvenir Five-SeveN | Kami (Field-Tested)": {
+      "buff163_goods_id": 1156632,
+      "buffmarket_goods_id": 53070
+    },
+    "Souvenir Negev | Palm (Factory New)": {
+      "buff163_goods_id": 1156635,
+      "buffmarket_goods_id": 53071
+    },
+    "Souvenir AK-47 | Jaguar (Minimal Wear)": {
+      "buff163_goods_id": 1156636,
+      "buffmarket_goods_id": 53072
+    },
+    "Souvenir Negev | Army Sheen (Minimal Wear)": {
+      "buff163_goods_id": 1156637,
+      "buffmarket_goods_id": 53073
+    },
+    "Souvenir MAC-10 | Whitefish (Factory New)": {
+      "buff163_goods_id": 1156638,
+      "buffmarket_goods_id": 53074
+    },
+    "Souvenir MAC-10 | Light Box (Field-Tested)": {
+      "buff163_goods_id": 1156639,
+      "youpin_id": 128046,
+      "buffmarket_goods_id": 53075
+    },
+    "Souvenir Glock-18 | Ironwork (Battle-Scarred)": {
+      "buff163_goods_id": 1156641,
+      "youpin_id": 128043,
+      "buffmarket_goods_id": 53076
+    },
+    "Souvenir MP9 | Mount Fuji (Field-Tested)": {
+      "buff163_goods_id": 1156642,
+      "buffmarket_goods_id": 53077
+    },
+    "Souvenir Tec-9 | Orange Murano (Minimal Wear)": {
+      "buff163_goods_id": 1156643,
+      "youpin_id": 128083,
+      "buffmarket_goods_id": 53079
+    },
+    "Souvenir Dual Berettas | Heist (Field-Tested)": {
+      "buff163_goods_id": 1156646,
+      "buffmarket_goods_id": 53081
+    },
+    "Souvenir SCAR-20 | Jungle Slipstream (Factory New)": {
+      "buff163_goods_id": 1156647,
+      "buffmarket_goods_id": 53078
+    },
+    "Sticker | luchov (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156648,
+      "youpin_id": 128097,
+      "buffmarket_goods_id": 53082
+    },
+    "Souvenir Dual Berettas | Flora Carnivora (Minimal Wear)": {
+      "buff163_goods_id": 1156650,
+      "buffmarket_goods_id": 53083
+    },
+    "Souvenir Galil AR | Crimson Tsunami (Field-Tested)": {
+      "buff163_goods_id": 1156651,
+      "youpin_id": 128085,
+      "buffmarket_goods_id": 53084
+    },
+    "Sticker | S1ren (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156653,
+      "buffmarket_goods_id": 53085
+    },
+    "Sticker Slab | w0nderful (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156654,
+      "youpin_id": 128156,
+      "buffmarket_goods_id": 53086
+    },
+    "Souvenir Galil AR | Crimson Tsunami (Well-Worn)": {
+      "buff163_goods_id": 1156656,
+      "buffmarket_goods_id": 53087
+    },
+    "Souvenir P250 | Lotus Imprint (Field-Tested)": {
+      "buff163_goods_id": 1156657,
+      "youpin_id": 128125,
+      "buffmarket_goods_id": 53088
+    },
+    "Sticker | phzy (Gold) | Singapore 2026": {
+      "buff163_goods_id": 1156658,
+      "youpin_id": 127388,
+      "buffmarket_goods_id": 53089,
+      "buff163_sticker_id": 146191
+    },
+    "Souvenir M4A4 | The Battlestar (Minimal Wear)": {
+      "buff163_goods_id": 1156659,
+      "youpin_id": 128098,
+      "buffmarket_goods_id": 53090
+    },
+    "Souvenir MP9 | Featherweight (Minimal Wear)": {
+      "buff163_goods_id": 1156660,
+      "youpin_id": 128099,
+      "buffmarket_goods_id": 53091
+    },
+    "Souvenir XM1014 | Irezumi (Field-Tested)": {
+      "buff163_goods_id": 1156661,
+      "buffmarket_goods_id": 53092
+    },
+    "Sticker Slab | huNter- (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156662,
+      "buffmarket_goods_id": 53093
+    },
+    "Souvenir SG 553 | Darkwing (Factory New)": {
+      "buff163_goods_id": 1156663,
+      "buffmarket_goods_id": 53094
+    },
+    "Souvenir Nova | Koi (Factory New)": {
+      "buff163_goods_id": 1156664,
+      "buffmarket_goods_id": 53095
+    },
+    "Sticker | khaN (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156665,
+      "buffmarket_goods_id": 53096
+    },
+    "Souvenir P90 | Chopper (Factory New)": {
+      "buff163_goods_id": 1156666,
+      "buffmarket_goods_id": 53097
+    },
+    "Souvenir P250 | Iron Clad (Factory New)": {
+      "buff163_goods_id": 1156667,
+      "buffmarket_goods_id": 53098
+    },
+    "Souvenir Five-SeveN | Desert Seal (Battle-Scarred)": {
+      "buff163_goods_id": 1156668,
+      "buffmarket_goods_id": 53099
+    },
+    "Souvenir P250 | Steel Disruption (Field-Tested)": {
+      "buff163_goods_id": 1156669,
+      "buffmarket_goods_id": 53100
+    },
+    "Souvenir P250 | Verdigris (Factory New)": {
+      "buff163_goods_id": 1156670,
+      "buffmarket_goods_id": 53101
+    },
+    "Souvenir Dual Berettas | Panther (Minimal Wear)": {
+      "buff163_goods_id": 1156672,
+      "buffmarket_goods_id": 53102
+    },
+    "Souvenir MAC-10 | Poplar Thicket (Minimal Wear)": {
+      "buff163_goods_id": 1156673,
+      "buffmarket_goods_id": 53103
+    },
+    "Souvenir P90 | Neoqueen (Factory New)": {
+      "buff163_goods_id": 1156674,
+      "buffmarket_goods_id": 53104
+    },
+    "Souvenir P2000 | Red Wing (Factory New)": {
+      "buff163_goods_id": 1156675,
+      "buffmarket_goods_id": 53105
+    },
+    "Souvenir AUG | Creep (Field-Tested)": {
+      "buff163_goods_id": 1156676,
+      "buffmarket_goods_id": 53108
+    },
+    "Souvenir Galil AR | Chromatic Aberration (Field-Tested)": {
+      "buff163_goods_id": 1156677,
+      "youpin_id": 127795,
+      "buffmarket_goods_id": 53109
+    },
+    "Souvenir UMP-45 | Full Stop (Factory New)": {
+      "buff163_goods_id": 1156678,
+      "buffmarket_goods_id": 53106
+    },
+    "Souvenir XM1014 | Copperflage (Factory New)": {
+      "buff163_goods_id": 1156679,
+      "buffmarket_goods_id": 53107
+    },
+    "Souvenir FAMAS | Commemoration (Field-Tested)": {
+      "buff163_goods_id": 1156680,
+      "buffmarket_goods_id": 53110
+    },
+    "Sticker | ArtFr0st (Gold) | Singapore 2026": {
+      "buff163_goods_id": 1156681,
+      "buffmarket_goods_id": 53112,
+      "buff163_sticker_id": 146194
+    },
+    "Souvenir P90 | Reef Grief (Factory New)": {
+      "buff163_goods_id": 1156682,
+      "buffmarket_goods_id": 53111
+    },
+    "Sticker Slab | magixx (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156683,
+      "buffmarket_goods_id": 53114
+    },
+    "Souvenir XM1014 | Watchdog (Minimal Wear)": {
+      "buff163_goods_id": 1156684,
+      "buffmarket_goods_id": 53115
+    },
+    "Souvenir SG 553 | Dragon Tech (Minimal Wear)": {
+      "buff163_goods_id": 1156685,
+      "buffmarket_goods_id": 53116
+    },
+    "Souvenir MP9 | Deadly Poison (Minimal Wear)": {
+      "buff163_goods_id": 1156686,
+      "buffmarket_goods_id": 53117
+    },
+    "Souvenir P90 | Grim (Minimal Wear)": {
+      "buff163_goods_id": 1156687,
+      "buffmarket_goods_id": 53118
+    },
+    "Souvenir CZ75-Auto | Hydraulics (Minimal Wear)": {
+      "buff163_goods_id": 1156688,
+      "buffmarket_goods_id": 53113
+    },
+    "Souvenir P2000 | Lifted Spirits (Minimal Wear)": {
+      "buff163_goods_id": 1156689,
+      "buffmarket_goods_id": 53119
+    },
+    "Souvenir FAMAS | Valence (Field-Tested)": {
+      "buff163_goods_id": 1156691,
+      "buffmarket_goods_id": 53120
+    },
+    "Souvenir AUG | Creep (Minimal Wear)": {
+      "buff163_goods_id": 1156692,
+      "buffmarket_goods_id": 53121
+    },
+    "Souvenir MP7 | Whiteout (Field-Tested)": {
+      "buff163_goods_id": 1156693,
+      "buffmarket_goods_id": 53122
+    },
+    "Souvenir MAC-10 | Sakkaku (Field-Tested)": {
+      "buff163_goods_id": 1156694,
+      "youpin_id": 128135,
+      "buffmarket_goods_id": 53123
+    },
+    "Souvenir Tec-9 | Hades (Minimal Wear)": {
+      "buff163_goods_id": 1156695,
+      "buffmarket_goods_id": 53124
+    },
+    "Souvenir R8 Revolver | Junk Yard (Factory New)": {
+      "buff163_goods_id": 1156696,
+      "buffmarket_goods_id": 53125
+    },
+    "Souvenir Nova | Morning Sun (Minimal Wear)": {
+      "buff163_goods_id": 1156697,
+      "youpin_id": 128088,
+      "buffmarket_goods_id": 53126
+    },
+    "Sticker Slab | XANTARES (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156698,
+      "buffmarket_goods_id": 53127
+    },
+    "Souvenir Five-SeveN | Violent Daimyo (Minimal Wear)": {
+      "buff163_goods_id": 1156700,
+      "buffmarket_goods_id": 53128
+    },
+    "Sticker Slab | FUT (Gold, Ranked) | Cologne 2026": {
+      "buff163_goods_id": 1156702,
+      "buffmarket_goods_id": 53129
+    },
+    "Souvenir MP7 | Coral Paisley (Well-Worn)": {
+      "buff163_goods_id": 1156703,
+      "buffmarket_goods_id": 53130
+    },
+    "Sticker | insani (Gold) | Singapore 2026": {
+      "buff163_goods_id": 1156704,
+      "buffmarket_goods_id": 53131
+    },
+    "Souvenir P2000 | Dispatch (Factory New)": {
+      "buff163_goods_id": 1156705,
+      "buffmarket_goods_id": 53132
+    },
+    "Souvenir MP9 | Dune Asp (Well-Worn)": {
+      "buff163_goods_id": 1156706,
+      "buffmarket_goods_id": 53133
+    },
+    "Souvenir MP7 | Cirrus (Factory New)": {
+      "buff163_goods_id": 1156707,
+      "buffmarket_goods_id": 53134
+    },
+    "Souvenir MP9 | Spy Prototype (Field-Tested)": {
+      "buff163_goods_id": 1156708,
+      "buffmarket_goods_id": 53135
+    },
+    "Souvenir SSG 08 | Big Iron (Factory New)": {
+      "buff163_goods_id": 1156709,
+      "buffmarket_goods_id": 53136
+    },
+    "Souvenir SG 553 | Cyberforce (Field-Tested)": {
+      "buff163_goods_id": 1156710,
+      "youpin_id": 128108,
+      "buffmarket_goods_id": 53137
+    },
+    "Sticker Slab | G2 esports (Gold) | Singapore 2026": {
+      "buff163_goods_id": 1156711,
+      "buffmarket_goods_id": 53138
+    },
+    "Souvenir AUG | Signal Scanner (Minimal Wear)": {
+      "buff163_goods_id": 1156716,
+      "buffmarket_goods_id": 53139
+    },
+    "Sticker Slab | Jimpphat (Holo) | Singapore 2026": {
+      "buff163_goods_id": 1156717,
+      "buffmarket_goods_id": 53140
+    },
+    "Souvenir P250 | Verdigris (Minimal Wear)": {
+      "buff163_goods_id": 1156718,
+      "buffmarket_goods_id": 53141
+    },
+    "Souvenir Sawed-Off | Fubar (Well-Worn)": {
+      "buff163_goods_id": 1156719,
+      "buffmarket_goods_id": 53142
+    },
+    "Souvenir SCAR-20 | Arctic Camo Panels (Minimal Wear)": {
+      "buff163_goods_id": 1156720,
+      "buffmarket_goods_id": 53143
+    },
+    "Souvenir MP9 | Dune Asp (Battle-Scarred)": {
+      "buff163_goods_id": 1156721,
+      "buffmarket_goods_id": 53144
+    },
+    "Souvenir MAC-10 | Light Box (Well-Worn)": {
+      "buff163_goods_id": 1156723,
+      "buffmarket_goods_id": 53145
+    },
+    "Souvenir P250 | Valence (Minimal Wear)": {
+      "buff163_goods_id": 1156724,
+      "buffmarket_goods_id": 53147
+    },
+    "Souvenir MP9 | Mount Fuji (Minimal Wear)": {
+      "buff163_goods_id": 1156725,
+      "buffmarket_goods_id": 53146
+    },
+    "Souvenir XM1014 | Black Site (Well-Worn)": {
+      "buff163_goods_id": 1156729,
+      "buffmarket_goods_id": 53148
+    },
+    "Souvenir MP7 | Just Smile (Minimal Wear)": {
+      "buff163_goods_id": 1156730,
+      "buffmarket_goods_id": 53149
+    },
+    "Souvenir CZ75-Auto | Army Sheen (Minimal Wear)": {
+      "buff163_goods_id": 1156731,
+      "buffmarket_goods_id": 53150
+    },
+    "Souvenir Negev | Boroque Sand (Minimal Wear)": {
+      "buff163_goods_id": 1156733,
+      "buffmarket_goods_id": 53151
+    },
+    "Souvenir USP-S | Spiral Glitch (Minimal Wear)": {
+      "buff163_goods_id": 1156734,
+      "buffmarket_goods_id": 53152
+    },
+    "Sticker | luchov (Gold) | Singapore 2026": {
+      "buff163_goods_id": 1156735,
+      "youpin_id": 128096,
+      "buffmarket_goods_id": 53153,
+      "buff163_sticker_id": 146224
+    },
+    "Souvenir Dual Berettas | Silver Pour (Battle-Scarred)": {
+      "buff163_goods_id": 1156736,
+      "youpin_id": 124611,
+      "buffmarket_goods_id": 53154
+    },
+    "Souvenir AWP | Hyper Beast (Minimal Wear)": {
+      "buff163_goods_id": 1156737,
+      "youpin_id": 128152,
+      "buffmarket_goods_id": 53155
+    },
+    "Souvenir USP-S | Whiteout (Battle-Scarred)": {
+      "buff163_goods_id": 1156740,
+      "buffmarket_goods_id": 53156
+    },
+    "Souvenir Glock-18 | Umbral Rabbit (Minimal Wear)": {
+      "buff163_goods_id": 1156744,
+      "buffmarket_goods_id": 53157
+    },
+    "Souvenir MAG-7 | Justice (Minimal Wear)": {
+      "buff163_goods_id": 1156745,
+      "buffmarket_goods_id": 53158
+    },
+    "Souvenir MP9 | Rose Iron (Minimal Wear)": {
+      "buff163_goods_id": 1156746,
+      "buffmarket_goods_id": 53159
+    },
+    "Souvenir P250 | Asiimov (Field-Tested)": {
+      "buff163_goods_id": 1156747,
+      "buffmarket_goods_id": 53160
+    },
+    "Souvenir FAMAS | ZX Spectron (Well-Worn)": {
+      "buff163_goods_id": 1156750,
+      "buffmarket_goods_id": 53161
+    },
+    "Souvenir AUG | Ricochet (Factory New)": {
+      "buff163_goods_id": 1156752,
+      "buffmarket_goods_id": 53162
+    },
+    "Sticker Slab | AZR (Gold) | London 2018": {
+      "buff163_goods_id": 1156753,
+      "youpin_id": 128165,
+      "buffmarket_goods_id": 53163
+    },
+    "Souvenir AK-47 | Rat Rod (Battle-Scarred)": {
+      "buff163_goods_id": 1156754,
+      "buffmarket_goods_id": 53164
     },
     "Sticker Slab | chrisJ (Foil) | Cologne 2015": {
       "youpin_id": 115870
@@ -276387,9 +277130,6 @@
     "Souvenir Tec-9 | Ossified (Factory New)": {
       "youpin_id": 124474
     },
-    "Souvenir Galil AR | Crimson Tsunami (Minimal Wear)": {
-      "youpin_id": 124519
-    },
     "Souvenir P250 | Nevermore (Field-Tested)": {
       "youpin_id": 124539
     },
@@ -276398,12 +277138,6 @@
     },
     "Sticker Slab | zevy | Paris 2023": {
       "youpin_id": 124590
-    },
-    "Souvenir Dual Berettas | Silver Pour (Battle-Scarred)": {
-      "youpin_id": 124611
-    },
-    "Souvenir Desert Eagle | Blue Ply (Well-Worn)": {
-      "youpin_id": 124759
     },
     "Sticker Slab | Zyphon (Gold) | Rio 2022": {
       "youpin_id": 124766
@@ -276419,9 +277153,6 @@
     },
     "Sticker Slab | fnx (Foil) | Cologne 2016": {
       "youpin_id": 125124
-    },
-    "Souvenir Dual Berettas | Rose Nacre (Minimal Wear)": {
-      "youpin_id": 125290
     },
     "Souvenir AK-47 | Phantom Disruptor (Factory New)": {
       "youpin_id": 125911
@@ -276441,19 +277172,9 @@
     "Souvenir SSG 08 | Dragonfire (Minimal Wear)": {
       "youpin_id": 127219
     },
-    "Sticker | phzy (Gold) | Singapore 2026": {
-      "youpin_id": 127388,
-      "buff163_sticker_id": 146191
-    },
     "Sticker | Jorko (Gold) | Singapore 2026": {
       "youpin_id": 127390,
       "buffmarket_sticker_id": 25040
-    },
-    "Sticker Slab | Natus Vincere (Holo) | Singapore 2026": {
-      "youpin_id": 127786
-    },
-    "Souvenir Galil AR | Chromatic Aberration (Field-Tested)": {
-      "youpin_id": 127795
     },
     "Souvenir MP5-SD | Picnic (Battle-Scarred)": {
       "youpin_id": 127815
@@ -276461,14 +277182,32 @@
     "Souvenir M249 | Sage Camo (Well-Worn)": {
       "youpin_id": 127816
     },
-    "Souvenir M4A1-S | Golden Coil (Well-Worn)": {
-      "youpin_id": 127879
+    "Souvenir Galil AR | Acid Dart (Well-Worn)": {
+      "youpin_id": 128038
     },
-    "Souvenir P90 | Sunset Lily (Factory New)": {
-      "youpin_id": 127949
+    "Souvenir MP5-SD | Focus (Field-Tested)": {
+      "youpin_id": 128051
     },
-    "Souvenir MP7 | Urban Hazard (Field-Tested)": {
-      "youpin_id": 128008
+    "Souvenir MAC-10 | Cat Fight (Factory New)": {
+      "youpin_id": 128075
+    },
+    "Souvenir AK-47 | Asiimov (Factory New)": {
+      "youpin_id": 128079
+    },
+    "Souvenir M4A4 | Cyber Security (Minimal Wear)": {
+      "youpin_id": 128106
+    },
+    "Souvenir Tec-9 | Ice Cap (Minimal Wear)": {
+      "youpin_id": 128107
+    },
+    "Sticker Slab | KSCERATO (Gold) | Singapore 2026": {
+      "youpin_id": 128123
+    },
+    "Souvenir AWP | Fever Dream (Battle-Scarred)": {
+      "youpin_id": 128145
+    },
+    "Souvenir Glock-18 | Ghost Protocol (Field-Tested)": {
+      "youpin_id": 128147
     },
     "Sticker | kioShiMa (Gold) | Atlanta 2017": {
       "buff163_sticker_id": 3326,
@@ -279248,10 +279987,6 @@
       "buff163_sticker_id": 146106,
       "buffmarket_sticker_id": 25029
     },
-    "Sticker | Team Liquid (Gold) | Singapore 2026": {
-      "buff163_sticker_id": 146105,
-      "buffmarket_sticker_id": 25024
-    },
     "Sticker | 9z Team (Gold) | Singapore 2026": {
       "buff163_sticker_id": 146103,
       "buffmarket_sticker_id": 25023
@@ -279375,7 +280110,8 @@
       "buff163_sticker_id": 146161
     },
     "Sticker | MisteM (Gold) | Singapore 2026": {
-      "buff163_sticker_id": 146159
+      "buff163_sticker_id": 146159,
+      "buffmarket_sticker_id": 25108
     },
     "Sticker | Nemiga (Gold) | Singapore 2026": {
       "buff163_sticker_id": 146155,
@@ -279449,9 +280185,6 @@
       "buff163_sticker_id": 146197,
       "buffmarket_sticker_id": 25087
     },
-    "Sticker | ArtFr0st (Gold) | Singapore 2026": {
-      "buff163_sticker_id": 146194
-    },
     "Sticker | FL1T (Gold) | Singapore 2026": {
       "buff163_sticker_id": 146192,
       "buffmarket_sticker_id": 25082
@@ -279467,6 +280200,20 @@
     "Sticker | r1nkle (Gold) | Singapore 2026": {
       "buff163_sticker_id": 146185,
       "buffmarket_sticker_id": 25071
+    },
+    "Sticker | NertZ (Gold) | Singapore 2026": {
+      "buff163_sticker_id": 146229
+    },
+    "Sticker | sirah (Gold) | Singapore 2026": {
+      "buff163_sticker_id": 146228
+    },
+    "Sticker | Magnojez (Gold) | Singapore 2026": {
+      "buff163_sticker_id": 146227,
+      "buffmarket_sticker_id": 25115
+    },
+    "Sticker | iM (Gold) | Singapore 2026": {
+      "buff163_sticker_id": 146222,
+      "buffmarket_sticker_id": 25088
     },
     "Sticker | HexT (Gold) | Singapore 2026": {
       "buffmarket_sticker_id": {
@@ -279498,12 +280245,6 @@
         "applied_id": 25086
       }
     },
-    "Sticker | iM (Gold) | Singapore 2026": {
-      "buffmarket_sticker_id": {
-        "goods_id": null,
-        "applied_id": 25088
-      }
-    },
     "Sticker | siuhy (Gold) | Singapore 2026": {
       "buffmarket_sticker_id": {
         "goods_id": null,
@@ -279514,6 +280255,24 @@
       "buffmarket_sticker_id": {
         "goods_id": null,
         "applied_id": 25105
+      }
+    },
+    "Sticker | Krabeni (Gold) | Singapore 2026": {
+      "buffmarket_sticker_id": {
+        "goods_id": null,
+        "applied_id": 25112
+      }
+    },
+    "Sticker | XANTARES (Gold) | Singapore 2026": {
+      "buffmarket_sticker_id": {
+        "goods_id": null,
+        "applied_id": 25113
+      }
+    },
+    "Sticker | Jimpphat (Gold) | Singapore 2026": {
+      "buffmarket_sticker_id": {
+        "goods_id": null,
+        "applied_id": 25117
       }
     }
   },
