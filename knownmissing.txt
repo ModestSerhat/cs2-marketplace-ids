@@ -3,23 +3,15 @@ IDs of items known to be missing on all marketplaces (buff163, youpin898, buff.m
 Sticker | d1Ledez (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | zorte (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | n1ssim (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | KaiR0N- (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | KaiR0N- (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | Xant3r (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | Xant3r (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | MATYS (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | siuhy (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | LNZ (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | LNZ (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | NQZ (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | tomaszin (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | venomzera (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | venomzera (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | stavn (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | FL1T (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | xiELO (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | Chr1zN (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | nilo (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | susp (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | Kvem (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | MisteM (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
@@ -46,7 +38,6 @@ Sticker | nettik (Gold) | Singapore 2026 (can be bought from the Singapore 2026 
 Sticker | vexite (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | cool4st (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | fury5k (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
-Sticker | ROUX (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | sk0R (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | tikuak (Holo) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
 Sticker | tikuak (Gold) | Singapore 2026 (can be bought from the Singapore 2026 Major Shop)
@@ -87,11 +78,10 @@ IDs of items known to be missing on buff163 and buff.market:
 Sticker | Magisk (Gold) | Singapore 2026
 Sticker | Jorko (Gold) | Singapore 2026
 Sticker | JT (Holo) | Singapore 2026
-Sticker | jottAAA (Holo) | Singapore 2026
-Sticker | d1Ledez (Holo) | Singapore 2026
 Sticker | Cxzi (Holo) | Singapore 2026
-Sticker | Krabeni (Holo) | Singapore 2026
 Sticker | sjuush (Holo) | Singapore 2026
+Sticker | xiELO (Gold) | Singapore 2026
+Sticker | malbsMd (Gold) | Singapore 2026
 
 IDs of items known to be missing on youpin898:
 Sticker | fnx (Gold) | Boston 2018
@@ -172,7 +162,6 @@ Sticker | kNgV- (Gold) | Boston 2018
 Souvenir Charm | Budapest 2025 Highlight | xertioN vs FaZe on Nuke
 ★ StatTrak™ Ursus Knife | Boreal Forest (Factory New)
 Sticker | BIG (Gold) | Cologne 2026
-Sticker | jcobbb (Gold) | Singapore 2026
 Sticker | reck (Foil) | Singapore 2026
 Sticker | decenty (Foil) | Singapore 2026
 Sticker | bLitz (Foil) | Singapore 2026
@@ -181,7 +170,6 @@ Sticker | susp (Foil) | Singapore 2026
 Sticker | S1ren (Foil) | Singapore 2026
 Sticker | regali | Singapore 2026
 Sticker | venomzera | Singapore 2026
-Sticker | rdnzao (Foil) | Singapore 2026
 Sticker | Xant3r (Foil) | Singapore 2026
 Sticker | noway (Foil) | Singapore 2026
 Sticker | LNZ (Foil) | Singapore 2026
@@ -201,7 +189,6 @@ Sticker | Chr1zN (Foil) | Singapore 2026
 Sticker | HexT | Singapore 2026
 Sticker | tikuak (Foil) | Singapore 2026
 Sticker | cool4st (Foil) | Singapore 2026
-Sticker | slaxz- | Singapore 2026
 Sticker | Kvem (Foil) | Singapore 2026
 Sticker | MartinezSa (Foil) | Singapore 2026
 Sticker | fr3nd (Foil) | Singapore 2026
@@ -220,8 +207,6 @@ Sticker | bLitz (Holo) | Singapore 2026
 Sticker | gafolo (Foil) | Singapore 2026
 Sticker | venomzera (Foil) | Singapore 2026
 Sticker | MartinezSa (Holo) | Singapore 2026
-Sticker | mezii (Gold) | Singapore 2026
-Sticker | JBa (Holo) | Singapore 2026
 Sticker | doc (Holo) | Singapore 2026
 Sticker | rdnzao (Holo) | Singapore 2026
 Sticker | Swisher (Holo) | Singapore 2026
@@ -251,28 +236,21 @@ Sticker | INS (Holo) | Singapore 2026
 Sticker | vexite (Holo) | Singapore 2026
 Sticker | nettik (Holo) | Singapore 2026
 Sticker | aliStair (Holo) | Singapore 2026
-Sticker | G2 esports (Gold) | Singapore 2026
 Sticker | asap (Gold) | Singapore 2026
-Sticker | zorte (Holo) | Singapore 2026
 Sticker | Team Liquid (Gold) | Singapore 2026
 Sticker | Brollan (Holo) | Singapore 2026
-Sticker | adamb (Holo) | Singapore 2026
 Sticker | S1ren (Holo) | Singapore 2026
 Sticker | khaN (Holo) | Singapore 2026
 Sticker | ArtFr0st (Gold) | Singapore 2026
-Sticker | insani (Gold) | Singapore 2026
 Sticker | syph0 (Gold) | Singapore 2026
 Sticker | poiii (Gold) | Singapore 2026
 Sticker | sirah (Gold) | Singapore 2026
-Sticker | Chinggis Warriors (Gold) | Singapore 2026
 Sticker | Wicadia (Gold) | Singapore 2026
 Sticker | kyxsan (Gold) | Singapore 2026
 Sticker | MartinezSa (Gold) | Singapore 2026
 Sticker | Boombl4 (Gold) | Singapore 2026
 Sticker | NertZ (Holo) | Singapore 2026
-Sticker | kyxsan (Holo) | Singapore 2026
 Sticker | Lake (Holo) | Singapore 2026
-Sticker | Nemiga (Gold) | Singapore 2026
 Sticker | Krabeni (Gold) | Singapore 2026
 Sticker | woxic (Gold) | Singapore 2026
 Sticker | dumau (Holo) | Singapore 2026
@@ -286,6 +264,18 @@ Sticker | gafolo (Holo) | Singapore 2026
 Sticker | aliStair (Gold) | Singapore 2026
 Sticker | FlyQuest (Gold) | Singapore 2026
 Sticker | Magnojez (Gold) | Singapore 2026
+Sticker | KaiR0N- (Holo) | Singapore 2026
+Sticker | LNZ (Gold) | Singapore 2026
+Sticker | xiELO (Holo) | Singapore 2026
+Sticker | r1nkle (Gold) | Singapore 2026
+Sticker | siuhy (Gold) | Singapore 2026
+Sticker | siuhy (Holo) | Singapore 2026
+Sticker | nilo (Holo) | Singapore 2026
+Sticker | susp (Gold) | Singapore 2026
+Sticker | stavn (Gold) | Singapore 2026
+Sticker | Xant3r (Holo) | Singapore 2026
+Sticker | xKacpersky (Gold) | Singapore 2026
+Sticker | ROUX (Gold) | Singapore 2026
 
 IDs of items known to be missing on cs.money:
 Boston 2018 Legends (Holo-Foil)
@@ -1508,11 +1498,28 @@ Sticker | gafolo (Holo) | Singapore 2026
 Sticker | aliStair (Gold) | Singapore 2026
 Sticker | FlyQuest (Gold) | Singapore 2026
 Sticker | Magnojez (Gold) | Singapore 2026
+Sticker | d1Ledez (Holo) | Singapore 2026
+Sticker | KaiR0N- (Holo) | Singapore 2026
+Sticker | LNZ (Gold) | Singapore 2026
+Sticker | Krabeni (Holo) | Singapore 2026
+Sticker | xiELO (Holo) | Singapore 2026
+Sticker | r1nkle (Gold) | Singapore 2026
+Sticker | siuhy (Gold) | Singapore 2026
+Sticker | siuhy (Holo) | Singapore 2026
+Sticker | Jimpphat (Gold) | Singapore 2026
+Sticker | nilo (Holo) | Singapore 2026
+Sticker | jottAAA (Holo) | Singapore 2026
+Sticker | FL1T (Holo) | Singapore 2026
+Sticker | susp (Gold) | Singapore 2026
+Sticker | stavn (Gold) | Singapore 2026
+Sticker | Wildcard (Gold) | Singapore 2026
+Sticker | Xant3r (Holo) | Singapore 2026
+Sticker | xKacpersky (Gold) | Singapore 2026
+Sticker | ROUX (Gold) | Singapore 2026
 Sticker | Magisk (Gold) | Singapore 2026
 Sticker | Jorko (Gold) | Singapore 2026
 Sticker | JT (Holo) | Singapore 2026
-Sticker | jottAAA (Holo) | Singapore 2026
-Sticker | d1Ledez (Holo) | Singapore 2026
 Sticker | Cxzi (Holo) | Singapore 2026
-Sticker | Krabeni (Holo) | Singapore 2026
 Sticker | sjuush (Holo) | Singapore 2026
+Sticker | xiELO (Gold) | Singapore 2026
+Sticker | malbsMd (Gold) | Singapore 2026
